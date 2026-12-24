@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Wiring of the Kobra 2 Max stock harness to the Manta M5P.
+"""Wiring of the Kobra 2 Max components to the Manta M5P.
 
 The tables below are the single source for the wiring diagram.
 
@@ -24,130 +24,141 @@ RED, BLACK, ORANGE = "#d32f2f", "#212121", "#ef6c00"
 GREEN, YELLOW, BLUE, PURPLE = "#2e7d32", "#c9a400", "#1565c0", "#7b1fa2"
 CYAN, PINK, BROWN, GREY = "#00838f", "#c2185b", "#6d4c41", "#9e9e9e"
 
-# Stock mainboard connectors, seen from above with the locking side of the
-# two-row connectors on the right. Source: codexnovus (see README).
+# Connectors on the components. All of them are male, so the cable has a female
+# plug on both ends. Names and print head pins: codexnovus (see README).
+# PRINT HEAD is drawn as seen into the header, with the key notch on the left.
+MOTOR_PINS = [("A1",), ("A2",), ("B1",), ("B2",)]
+MOTOR_PLUG = "6-way PH 2.0, 4 contacts"
 STOCK = {
-    "E-CON": [("H+", "H+"), ("H+", "H-"), ("H-", "H-"), ("SCLK", "MISO"),
-              ("MOSI", "N/C"), ("LEVEL", "T0"), ("CS", "GND"), ("N/C", "5V"),
-              ("F1", "A1"), ("24V", "A2"), ("F0", "B1"), ("CH-GND", "B2")],
-    "X-CON": [("N/C", "N/C"), ("N/C", "X LIMIT"), ("N/C", "GND"),
-              ("N/C", "A1"), ("CH-GND", "A2"), ("GND", "B1"),
-              ("FILAMENT", "B2")],
-    "Y-CON": [("A1",), ("A2",), ("B1",), ("B2",), ("GND",), ("LIMIT",),
-              ("N/C",)],
-    "ZL": [("A1",), ("A2",), ("B1",), ("B2",)],
-    "ZR": [("A1",), ("A2",), ("B1",), ("B2",)],
-    "ACC-SENSOR": [("GND",), ("MOSI",), ("MISO",), ("SCLK",), ("CS",),
-                   ("GND",), ("5V",)],
-    "CALIBRATION": [("S",), ("GND",)],
-    "T1": [("T1",), ("GND",)],
-    "MB-FAN": [("FAN+",), ("FAN-",)],
-    "LIGHT": [("24V",), ("LIGHT",)],
+    "PRINT HEAD": [("MISO", "T0"), ("SCLK", "LEVEL"), ("MOSI", "CS"),
+                   ("GND", "5V"), ("CH-GND", "F1"), ("F0", "24V"),
+                   ("H-", "H-"), ("H-", "H+"), ("H+", "H+")],
+    "E MOTOR": MOTOR_PINS, "X MOTOR": MOTOR_PINS, "Y MOTOR": MOTOR_PINS,
+    "Z MOTOR L": MOTOR_PINS, "Z MOTOR R": MOTOR_PINS,
+    "X SWITCH": [("S",), ("G",)],
+    "Y SWITCH": [("S",), ("G",)],
+    "FILAMENT": [("S",), ("G",)],
+    "X CHASSIS": [("CH-GND",)],
+    "BED ACCEL": [("5V",), ("GND",), ("CS",), ("SCLK",), ("MISO",),
+                  ("MOSI",), ("GND",)],
+    "HEIGHT SW": [("S",), ("GND",)],
+    "BED NTC": [("T1",), ("GND",)],
+    "BOARD FAN": [("FAN+",), ("FAN-",)],
 }
 PLUG = {
-    "E-CON": "24-pin PHB 2.0", "X-CON": "14-pin PHB 2.0",
-    "Y-CON": "7-pin XH 2.54", "ZL": "4-pin XH 2.54", "ZR": "4-pin XH 2.54",
-    "ACC-SENSOR": "7-pin PH 2.0", "CALIBRATION": "2-pin PH 2.0",
-    "T1": "2-pin XH 2.54", "MB-FAN": "2-pin XH 2.54", "LIGHT": "2-pin XH 2.54",
+    "PRINT HEAD": "2x9 IDC 2.54", "E MOTOR": MOTOR_PLUG,
+    "X MOTOR": MOTOR_PLUG, "Y MOTOR": MOTOR_PLUG, "Z MOTOR L": MOTOR_PLUG,
+    "Z MOTOR R": MOTOR_PLUG, "X SWITCH": "3-way XH 2.54",
+    "Y SWITCH": "3-way XH 2.54, V empty", "FILAMENT": "3-way XH 2.54",
+    "X CHASSIS": "as on the old cable", "BED ACCEL": "7-way PH 2.0",
+    "HEIGHT SW": "2-way PH 2.0", "BED NTC": "own lead, XH 2.54",
+    "BOARD FAN": "own lead, XH 2.54",
 }
+# Position on the connector is not documented: identify by measurement, so the
+# drawing shows signal names without pin numbers.
+MEASURE = {name for name in STOCK
+           if name not in ("PRINT HEAD", "BED ACCEL")}
+# Shown below the connector drawing
+NOTES = {"PRINT HEAD": [
+    "Seen into the header on the print head,",
+    "key notch on the left.",
+    "",
+    "Check the orientation before crimping,",
+    "print head unplugged:",
+    "8L beeps with 7L and 7R, not with 9L.",
+    "8R beeps with 9L and 9R, not with 7R.",
+    "7L to 9L: about 10 ohm (heater).",
+    "1R to 4L: about 100k (thermistor).",
+    "If this does not match, stop: left and",
+    "right or top and bottom are swapped."]}
 
-MOTOR_AWG = "22 AWG"
-SIGNAL = "26-28 AWG"
+MOTOR_AWG = "24 AWG"
+SIGNAL = "26 AWG"
+RIBBON = "28 AWG ribbon"
+OWN = "own lead"
 
 
-def motor(pins):
-    """Rows of a motor connector in physical order. pins: A1 A2 B1 B2."""
-    a1, a2, b1, b2 = pins
-    return [("2B", b2, PURPLE, MOTOR_AWG, None),
-            ("2A", b1, BLUE, MOTOR_AWG, None),
-            ("1A", a1, GREEN, MOTOR_AWG, None),
-            ("1B", a2, YELLOW, MOTOR_AWG, None)]
+def motor():
+    """Rows of a motor connector in the order of the M5P terminals."""
+    return [("2B", ["B2"], PURPLE, MOTOR_AWG, None),
+            ("2A", ["B1"], BLUE, MOTOR_AWG, None),
+            ("1A", ["A1"], GREEN, MOTOR_AWG, None),
+            ("1B", ["A2"], YELLOW, MOTOR_AWG, None)]
 
 
-# sheet -> [(stock connector, [(M5P connector, note, rows)])]
-# row: (M5P terminal, stock pins or None, colour, wire, config option)
-# Stock pins are "<row>L"/"<row>R" on two-row connectors, else "<row>".
+def switch(pin, option, colour=CYAN, ground="G"):
+    return [(pin, ["S"], colour, SIGNAL, option),
+            ("GND", [ground], BLACK, SIGNAL, None),
+            ("5V", None, GREY, "", None)]
+
+
+# sheet -> [(component, [(M5P connector, note, rows)])]
+# row: (M5P terminal, component pins or None, colour, wire, config option)
+# Component pins are "<row>L"/"<row>R" on two-row connectors, the signal name
+# for connectors in MEASURE, else "<row>".
 HARNESS = {
-    "E-CON": [("E-CON", [
-        ("HE0", "screw terminal", [
-            ("VBB", ["1L", "1R", "2L"], RED, "18 AWG", None),
-            ("PC5", ["2R", "3L", "3R"], BLACK, "18 AWG",
-             "extruder.heater_pin")]),
-        ("M4", "XH 2.54, driver slot 4",
-         motor([["9R"], ["10R"], ["11R"], ["12R"]])),
-        ("FAN0", "XH 2.54, VFAN0 jumper on VBB (24V)", [
-            ("+ VFAN0", ["10L"], RED, "22-24 AWG", None),
-            ("- PA4", ["11L"], CYAN, "24-26 AWG", "fan.pin")]),
-        ("FAN1", "XH 2.54, VFAN1 jumper on VBB (24V)", [
-            ("+ VFAN1", None, GREY, "", None),
-            ("- PA3", ["9L"], PINK, "24-26 AWG",
-             "heater_fan hotend_cooling_fan.pin")]),
-        ("TH0", "XH 2.54, no PT1000 jumper", [
-            ("GND", ["7R"], BLACK, SIGNAL + ", splice", None),
-            ("PA1", ["6R"], BROWN, SIGNAL, "extruder.sensor_pin")]),
-        ("EXP1", "2x5 header", [
-            ("3 PB3", ["4L"], YELLOW, SIGNAL, "lis2dw head.SCK"),
-            ("5 PB5", ["5L"], BLUE, SIGNAL, "lis2dw head.MOSI"),
-            ("6 PB4", ["4R"], GREEN, SIGNAL, "lis2dw head.MISO"),
-            ("8 PB6", ["7L"], PURPLE, SIGNAL, "lis2dw head.cs_pin"),
-            ("9 GND", ["7R"], BLACK, SIGNAL + ", splice", None),
-            ("10 5V", ["8R"], ORANGE, SIGNAL, None)]),
-        ("EXP2", "2x5 header, LEVEL 5V max", [
-            ("7 PC12", ["6L"], CYAN, SIGNAL, "probe.pin")]),
-        ("PSU EARTH", "ring terminal, not GND", [
-            ("PE", ["12L"], GREEN, "22 AWG", None)]),
-    ])],
-    "X-CON and Y-CON": [
-        ("X-CON", [
-            ("M1", "XH 2.54, driver slot 1",
-             motor([["4R"], ["5R"], ["6R"], ["7R"]])),
-            ("MIN1", "XH 2.54, no DIAG jumper", [
-                ("PD3", ["2R"], CYAN, SIGNAL, "stepper_x.endstop_pin"),
-                ("GND", ["3R"], BLACK, SIGNAL, None),
-                ("5V", None, GREY, "", None)]),
-            ("MIN4", "XH 2.54, no DIAG jumper", [
-                ("PC2", ["7L"], PINK, SIGNAL,
-                 "filament_switch_sensor filament_sensor.switch_pin"),
-                ("GND", ["6L"], BLACK, SIGNAL, None),
-                ("5V", None, GREY, "", None)]),
+    "Print head": [
+        ("PRINT HEAD", [
+            ("HE0", "screw terminal", [
+                ("VBB", ["8R", "9L", "9R"], RED, "3x " + RIBBON, None),
+                ("PC5", ["7L", "7R", "8L"], BLACK, "3x " + RIBBON,
+                 "extruder.heater_pin")]),
+            ("FAN0", "XH 2.54, VFAN0 jumper on VBB (24V)", [
+                ("+ VFAN0", ["6R"], RED, RIBBON, None),
+                ("- PA4", ["6L"], CYAN, RIBBON, "fan.pin")]),
+            ("FAN1", "XH 2.54, VFAN1 jumper on VBB (24V)", [
+                ("+ VFAN1", None, GREY, "", None),
+                ("- PA3", ["5R"], PINK, RIBBON,
+                 "heater_fan hotend_cooling_fan.pin")]),
+            ("TH0", "XH 2.54, no PT1000 jumper", [
+                ("GND", ["4L"], BLACK, RIBBON + ", splice", None),
+                ("PA1", ["1R"], BROWN, RIBBON, "extruder.sensor_pin")]),
+            ("EXP1", "2x5 header", [
+                ("3 PB3", ["2L"], YELLOW, RIBBON, "lis2dw head.SCK"),
+                ("5 PB5", ["3L"], BLUE, RIBBON, "lis2dw head.MOSI"),
+                ("6 PB4", ["1L"], GREEN, RIBBON, "lis2dw head.MISO"),
+                ("8 PB6", ["3R"], PURPLE, RIBBON, "lis2dw head.cs_pin"),
+                ("9 GND", ["4L"], BLACK, RIBBON + ", splice", None),
+                ("10 5V", ["4R"], ORANGE, RIBBON, None)]),
+            ("EXP2", "2x5 header, LEVEL 5V max", [
+                ("7 PC12", ["2R"], CYAN, RIBBON, "probe.pin")]),
             ("PSU EARTH", "ring terminal, not GND", [
-                ("PE", ["5L"], GREEN, "22 AWG", None)]),
+                ("PE", ["5L"], GREEN, RIBBON, None)]),
         ]),
-        ("Y-CON", [
-            ("M2", "XH 2.54, driver slot 2",
-             motor([["1"], ["2"], ["3"], ["4"]])),
-            ("MIN2", "XH 2.54, no DIAG jumper", [
-                ("PD2", ["6"], CYAN, SIGNAL, "stepper_y.endstop_pin"),
-                ("GND", ["5"], BLACK, SIGNAL, None),
-                ("5V", None, GREY, "", None)]),
-        ]),
+        ("E MOTOR", [("M4", "XH 2.54, driver slot 4", motor())]),
     ],
-    "Z, bed sensors and fan": [
-        ("ZL", [("M3A", "XH 2.54, driver slot 3",
-                 motor([["1"], ["2"], ["3"], ["4"]]))]),
-        ("ZR", [("M3B", "XH 2.54, driver slot 3",
-                 motor([["1"], ["2"], ["3"], ["4"]]))]),
-        ("ACC-SENSOR", [("SPI", "2x4 header", [
-            ("1 5V", ["7"], ORANGE, SIGNAL, None),
-            ("2 GND", ["6"], BLACK, SIGNAL, None),
-            ("3 PC0", ["5"], PURPLE, SIGNAL, "lis2dw bed.cs_pin"),
+    "X and Y axis": [
+        ("X MOTOR", [("M1", "XH 2.54, driver slot 1", motor())]),
+        ("X SWITCH", [("MIN1", "XH 2.54, no DIAG jumper",
+                       switch("PD3", "stepper_x.endstop_pin"))]),
+        ("FILAMENT", [("MIN4", "XH 2.54, no DIAG jumper", switch(
+            "PC2", "filament_switch_sensor filament_sensor.switch_pin",
+            PINK))]),
+        ("X CHASSIS", [("PSU EARTH", "ring terminal, not GND", [
+            ("PE", ["CH-GND"], GREEN, "22 AWG", None)])]),
+        ("Y MOTOR", [("M2", "XH 2.54, driver slot 2", motor())]),
+        ("Y SWITCH", [("MIN2", "XH 2.54, no DIAG jumper",
+                       switch("PD2", "stepper_y.endstop_pin"))]),
+    ],
+    "Z axis, bed and fan": [
+        ("Z MOTOR L", [("M3A", "XH 2.54, driver slot 3", motor())]),
+        ("Z MOTOR R", [("M3B", "XH 2.54, driver slot 3", motor())]),
+        ("BED ACCEL", [("SPI", "2x4 header", [
+            ("1 5V", ["1"], ORANGE, SIGNAL, None),
+            ("2 GND", ["2"], BLACK, SIGNAL, None),
+            ("3 PC0", ["3"], PURPLE, SIGNAL, "lis2dw bed.cs_pin"),
             ("4 PB13", ["4"], YELLOW, SIGNAL, "lis2dw bed.SCK"),
-            ("5 PB15", ["2"], BLUE, SIGNAL, "lis2dw bed.MOSI"),
-            ("6 PB14", ["3"], GREEN, SIGNAL, "lis2dw bed.MISO"),
-            ("8 GND", ["1"], BLACK, SIGNAL, None)])]),
-        ("CALIBRATION", [("MIN3", "XH 2.54, no DIAG jumper", [
-            ("PC3", ["1"], CYAN, SIGNAL, "stepper_z.endstop_pin"),
-            ("GND", ["2"], BLACK, SIGNAL, None),
-            ("5V", None, GREY, "", None)])]),
-        ("T1", [("TB", "XH 2.54", [
-            ("GND", ["2"], BLACK, SIGNAL, None),
-            ("PA0", ["1"], BROWN, SIGNAL, "heater_bed.sensor_pin")])]),
-        ("MB-FAN", [("FAN", "XH 2.54, always on", [
-            ("+ VBB", ["1"], RED, "24 AWG", None),
-            ("- GND", ["2"], BLACK, "24 AWG", None)])]),
-        ("LIGHT", [("HE1", "optional, screw terminal", [
-            ("VBB", ["1"], RED, "24 AWG", None),
-            ("PA7", ["2"], PINK, "24 AWG", None)])]),
+            ("5 PB15", ["6"], BLUE, SIGNAL, "lis2dw bed.MOSI"),
+            ("6 PB14", ["5"], GREEN, SIGNAL, "lis2dw bed.MISO"),
+            ("8 GND", ["7"], BLACK, SIGNAL, None)])]),
+        ("HEIGHT SW", [("MIN3", "XH 2.54, no DIAG jumper", switch(
+            "PC3", "stepper_z.endstop_pin", ground="GND"))]),
+        ("BED NTC", [("TB", "plug in directly", [
+            ("GND", ["GND"], BLACK, OWN, None),
+            ("PA0", ["T1"], BROWN, OWN, "heater_bed.sensor_pin")])]),
+        ("BOARD FAN", [("FAN", "check polarity, then plug in", [
+            ("+ VBB", ["FAN+"], RED, OWN, None),
+            ("- GND", ["FAN-"], BLACK, OWN, None)])]),
     ],
 }
 
@@ -266,37 +277,47 @@ def pin_colours(targets):
             for _, pins, colour, _, _ in rows for pin in pins or []}
 
 
+def pin_id(stock, row, column):
+    names = STOCK[stock][row]
+    if stock in MEASURE:
+        return names[column]
+    return "%d%s" % (row + 1, "LR"[column] if len(names) == 2 else "")
+
+
 def signal_name(stock, pin):
-    row = STOCK[stock][int(pin.rstrip("LR")) - 1]
-    return row[1 if pin.endswith("R") else 0]
+    return next(name for i, row in enumerate(STOCK[stock])
+                for j, name in enumerate(row) if pin_id(stock, i, j) == pin)
 
 
 def draw_stock(sheet, x, y, stock, colours):
-    """Physical view of a stock connector. Returns its height."""
+    """View into a component connector. Returns its height."""
     rows = STOCK[stock]
     cell, step = (108, 27) if len(rows[0]) == 2 else (120, 22)
     sheet.text(x, y, stock, 19, bold=True)
     sheet.text(x, y + 18, PLUG[stock], 13, "#555")
     y += 28
     if len(rows[0]) == 2:
-        # Locking side, as printed in the original pinout
-        sheet.rect(x + 2 * cell, y + 2 * step, 9, (len(rows) - 4) * step,
-                   BLACK)
+        # Key notch
+        sheet.rect(x - 9, y + 3.5 * step, 9, 2 * step, BLACK)
     for i, row in enumerate(rows):
         for j, name in enumerate(row):
-            pin = "%d%s" % (i + 1, "LR"[j] if len(row) == 2 else "")
+            pin = pin_id(stock, i, j)
             colour = colours.get(pin)
             sheet.rect(x + j * cell, y + i * step, cell, step,
                        "#ffffff" if colour else "#eeeeee", "#616161")
             if colour:
                 sheet.rect(x + j * cell + 3, y + i * step + 4, 7, step - 8,
                            colour)
-            sheet.text(x + j * cell + 15, y + i * step + step / 2 + 5, pin,
-                       12, "#757575")
+            if stock not in MEASURE:
+                sheet.text(x + j * cell + 15, y + i * step + step / 2 + 5,
+                           pin, 12, "#757575")
             sheet.text(x + (j + 1) * cell - 6, y + i * step + step / 2 + 5,
                        name, 13, "#212121" if colour else "#9e9e9e", "end",
                        bool(colour))
-    return 28 + len(rows) * step
+    notes = NOTES.get(stock, [])
+    for i, note in enumerate(notes):
+        sheet.text(x, y + len(rows) * step + 26 + i * 19, note, 14, "#b71c1c")
+    return 28 + len(rows) * step + len(notes) * 19
 
 
 GRIDS = {
@@ -321,8 +342,9 @@ def draw_grid(sheet, x, y, connector, rows):
 
 def harness_sheet(number, title, stocks):
     sheet = Sheet(number, title,
-                  "Left: stock plug, seen on the stock mainboard. Right: "
-                  "Manta M5P terminals in the order they sit on the board.")
+                  "Left: connector on the component. No pin number means: "
+                  "identify the pin with a multimeter (README). Right: Manta "
+                  "M5P, in board order.")
     left = y = 118
     for stock, targets in stocks:
         start = y
@@ -341,12 +363,13 @@ def harness_sheet(number, title, stocks):
                                "end")
                     continue
                 name = signal_name(stock, pins[0])
+                label = (name if stock in MEASURE
+                         else "%s  %s" % (" + ".join(pins), name))
                 sheet.line([(620, ry), (1000, ry)], colour,
-                           6 if wire.startswith("18") else 4)
+                           6 if wire.startswith("3x") else 4)
                 sheet.circle(1003, ry, 6, colour)
                 sheet.circle(617, ry, 6, colour)
-                sheet.text(600, ry + 5, "%s  %s" % (" + ".join(pins), name),
-                           14, anchor="end", bold=True)
+                sheet.text(600, ry + 5, label, 14, anchor="end", bold=True)
                 sheet.text(400, ry + 5, stock, 13, "#757575")
                 width = len(wire) * 6.4 + 12
                 sheet.rect(825 - width / 2, ry - 9, width, 18, "#ffffff")
@@ -359,15 +382,13 @@ def harness_sheet(number, title, stocks):
         if stock != stocks[-1][0]:
             sheet.line([(40, y - 9), (1440, y - 9)], "#bdbdbd", 1.5, "6 5")
         assert start < y
-    unused = [(s, "%d%s" % (i + 1, "LR"[j] if len(row) == 2 else ""))
-              for s, targets in stocks
-              for i, row in enumerate(STOCK[s]) for j, n in enumerate(row)
-              if "%d%s" % (i + 1, "LR"[j] if len(row) == 2 else "")
-              not in pin_colours(targets) and n != "N/C"]
+    unused = [(s, pin_id(s, i, j)) for s, targets in stocks
+              for i, row in enumerate(STOCK[s]) for j in range(len(row))
+              if pin_id(s, i, j) not in pin_colours(targets)]
     assert not unused, unused
     assert y < 1022, (title, y)
     sheet.text(40, 1024, "Tick a box when the wire passed the continuity test "
-               "from plug to plug and shows no short to its neighbours.",
+               "from end to end and shows no short to its neighbours.",
                14, "#555")
     return sheet
 
@@ -393,15 +414,17 @@ PLACES = {
     "M4": (1398, 700, 1445, 800), "M5": (1398, 803, 1445, 912),
 }
 SOURCE_COLOURS = {
-    "E-CON": "#c62828", "X-CON": "#1565c0", "Y-CON": "#2e7d32",
-    "ZL": "#6a1b9a", "ZR": "#6a1b9a", "ACC-SENSOR": "#ef6c00",
-    "CALIBRATION": "#00838f", "T1": "#6d4c41", "MB-FAN": "#455a64",
-    "LIGHT": "#ad1457", "POWER": "#212121", "HOTBED": "#212121",
+    "PRINT HEAD": "#c62828", "E MOTOR": "#ef6c00", "X MOTOR": "#1565c0",
+    "X SWITCH": "#1565c0", "FILAMENT": "#ad1457", "X CHASSIS": "#1565c0",
+    "Y MOTOR": "#2e7d32", "Y SWITCH": "#2e7d32", "Z MOTOR L": "#6a1b9a",
+    "Z MOTOR R": "#6a1b9a", "HEIGHT SW": "#6a1b9a", "BED ACCEL": "#00838f",
+    "BED NTC": "#6d4c41", "BOARD FAN": "#455a64", "POWER": "#212121",
+    "HOTBED": "#212121",
 }
 
 
 def overview_sheet():
-    sheet = Sheet(1, "Overview: which stock plug goes where",
+    sheet = Sheet(1, "Overview: which cable goes where",
                   "Manta M5P seen from above, orientation as in the "
                   "BIGTREETECH pinout. Grey connectors stay empty.")
     scale, ox, oy = 0.93, 40, 105
@@ -454,9 +477,9 @@ def overview_sheet():
                    bold=True)
 
     lx, ly = 1100, 122
-    sheet.text(lx, ly, "Stock plug", 18, bold=True)
+    sheet.text(lx, ly, "Component", 18, bold=True)
     for stock in ("POWER", "HOTBED", *STOCK):
-        ly += 30
+        ly += 27
         where = [c for c, s in sources.items() if stock in s]
         if "PSU EARTH" in where:
             where = [c for c in where if c != "PSU EARTH"] + ["earth"]
@@ -525,13 +548,13 @@ def power_sheet():
         ((195, 420), (485, 420), RED, "V+", "DC IN +", "existing"),
         ((195, 480), (485, 480), BLACK, "V-", "DC IN -", "existing"),
         ((795, 240), (1195, 240), RED, "24V OUT +", "DCIN VIN",
-         "POWER PSU+, 16 AWG"),
+         "stock POWER wire +"),
         ((795, 295), (1195, 295), BLACK, "24V OUT -", "DCIN GND",
-         "POWER PSU-, 16 AWG"),
+         "stock POWER wire -"),
         ((795, 400), (1195, 400), RED, "CONTROL +", "HB VIN",
-         "HOTBED+, 22-24 AWG"),
+         "stock HOTBED wire +"),
         ((795, 455), (1195, 455), BLUE, "CONTROL -", "HB PA5",
-         "HOTBED-, 22-24 AWG"),
+         "stock HOTBED wire -"),
         ((795, 640), (1195, 640), RED, "HOTBED +", "Bed +", "existing"),
         ((795, 700), (1195, 700), BLACK, "HOTBED -", "Bed -", "existing"),
     ]
@@ -555,8 +578,8 @@ def power_sheet():
             "external MOSFET.",
             "Check every screw terminal with a multimeter against the "
             "silkscreen. Swapped DCIN polarity destroys the board.",
-            "CHASSIS GND from E-CON 12L and X-CON 5L goes to the earth screw "
-            "of the power supply, not to GND of the M5P.",
+            "CHASSIS GND of the print head and the X axis goes to the earth "
+            "screw of the power supply, not to GND of the M5P.",
             "Mains voltage is exposed at the power supply terminals. Unplug "
             "the printer before you open the cover.")):
         sheet.text(60, 852 + i * 28, line, 15)

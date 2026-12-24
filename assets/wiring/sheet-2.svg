@@ -32,28 +32,28 @@
 <text x="485.0" y="485.0" font-size="14" fill="#212121" text-anchor="middle" font-weight="bold">DC IN -</text>
 <polyline points="795.0,240.0 1195.0,240.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
 <rect x="916.0" y="229.0" width="158.0" height="22.0" rx="0" fill="#fff" stroke="none" stroke-width="1.5"/>
-<text x="995.0" y="245.0" font-size="13" fill="#424242" text-anchor="middle">POWER PSU+, 16 AWG</text>
+<text x="995.0" y="245.0" font-size="13" fill="#424242" text-anchor="middle">stock POWER wire +</text>
 <rect x="743.0" y="225.0" width="104.0" height="30.0" rx="4" fill="#fff" stroke="#d32f2f" stroke-width="2.5"/>
 <text x="795.0" y="245.0" font-size="14" fill="#212121" text-anchor="middle" font-weight="bold">24V OUT +</text>
 <rect x="1143.0" y="225.0" width="104.0" height="30.0" rx="4" fill="#fff" stroke="#d32f2f" stroke-width="2.5"/>
 <text x="1195.0" y="245.0" font-size="14" fill="#212121" text-anchor="middle" font-weight="bold">DCIN VIN</text>
 <polyline points="795.0,295.0 1195.0,295.0" fill="none" stroke="#212121" stroke-width="5" stroke-linejoin="round"/>
 <rect x="916.0" y="284.0" width="158.0" height="22.0" rx="0" fill="#fff" stroke="none" stroke-width="1.5"/>
-<text x="995.0" y="300.0" font-size="13" fill="#424242" text-anchor="middle">POWER PSU-, 16 AWG</text>
+<text x="995.0" y="300.0" font-size="13" fill="#424242" text-anchor="middle">stock POWER wire -</text>
 <rect x="743.0" y="280.0" width="104.0" height="30.0" rx="4" fill="#fff" stroke="#212121" stroke-width="2.5"/>
 <text x="795.0" y="300.0" font-size="14" fill="#212121" text-anchor="middle" font-weight="bold">24V OUT -</text>
 <rect x="1143.0" y="280.0" width="104.0" height="30.0" rx="4" fill="#fff" stroke="#212121" stroke-width="2.5"/>
 <text x="1195.0" y="300.0" font-size="14" fill="#212121" text-anchor="middle" font-weight="bold">DCIN GND</text>
 <polyline points="795.0,400.0 1195.0,400.0" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
-<rect x="916.0" y="389.0" width="158.0" height="22.0" rx="0" fill="#fff" stroke="none" stroke-width="1.5"/>
-<text x="995.0" y="405.0" font-size="13" fill="#424242" text-anchor="middle">HOTBED+, 22-24 AWG</text>
+<rect x="912.0" y="389.0" width="166.0" height="22.0" rx="0" fill="#fff" stroke="none" stroke-width="1.5"/>
+<text x="995.0" y="405.0" font-size="13" fill="#424242" text-anchor="middle">stock HOTBED wire +</text>
 <rect x="743.0" y="385.0" width="104.0" height="30.0" rx="4" fill="#fff" stroke="#d32f2f" stroke-width="2.5"/>
 <text x="795.0" y="405.0" font-size="14" fill="#212121" text-anchor="middle" font-weight="bold">CONTROL +</text>
 <rect x="1143.0" y="385.0" width="104.0" height="30.0" rx="4" fill="#fff" stroke="#d32f2f" stroke-width="2.5"/>
 <text x="1195.0" y="405.0" font-size="14" fill="#212121" text-anchor="middle" font-weight="bold">HB VIN</text>
 <polyline points="795.0,455.0 1195.0,455.0" fill="none" stroke="#1565c0" stroke-width="5" stroke-linejoin="round"/>
-<rect x="916.0" y="444.0" width="158.0" height="22.0" rx="0" fill="#fff" stroke="none" stroke-width="1.5"/>
-<text x="995.0" y="460.0" font-size="13" fill="#424242" text-anchor="middle">HOTBED-, 22-24 AWG</text>
+<rect x="912.0" y="444.0" width="166.0" height="22.0" rx="0" fill="#fff" stroke="none" stroke-width="1.5"/>
+<text x="995.0" y="460.0" font-size="13" fill="#424242" text-anchor="middle">stock HOTBED wire -</text>
 <rect x="743.0" y="440.0" width="104.0" height="30.0" rx="4" fill="#fff" stroke="#1565c0" stroke-width="2.5"/>
 <text x="795.0" y="460.0" font-size="14" fill="#212121" text-anchor="middle" font-weight="bold">CONTROL -</text>
 <rect x="1143.0" y="440.0" width="104.0" height="30.0" rx="4" fill="#fff" stroke="#1565c0" stroke-width="2.5"/>
@@ -77,6 +77,6 @@
 <text x="60.0" y="852.0" font-size="15" fill="#212121" text-anchor="start">The bed draws about 17A. HB on the M5P is rated for 10A. HB may only switch the CONTROL input of the MOSFET board.</text>
 <text x="60.0" y="880.0" font-size="15" fill="#212121" text-anchor="start">Before connecting HOTBED, follow the two wires. They must be thin and end at CONTROL. If they run to the bed, stop and fit an external MOSFET.</text>
 <text x="60.0" y="908.0" font-size="15" fill="#212121" text-anchor="start">Check every screw terminal with a multimeter against the silkscreen. Swapped DCIN polarity destroys the board.</text>
-<text x="60.0" y="936.0" font-size="15" fill="#212121" text-anchor="start">CHASSIS GND from E-CON 12L and X-CON 5L goes to the earth screw of the power supply, not to GND of the M5P.</text>
+<text x="60.0" y="936.0" font-size="15" fill="#212121" text-anchor="start">CHASSIS GND of the print head and the X axis goes to the earth screw of the power supply, not to GND of the M5P.</text>
 <text x="60.0" y="964.0" font-size="15" fill="#212121" text-anchor="start">Mains voltage is exposed at the power supply terminals. Unplug the printer before you open the cover.</text>
 </svg>

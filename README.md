@@ -1,7 +1,9 @@
 # Anycubic Kobra 2 Max with a BIGTREETECH Manta M5P
 
-Wiring and Klipper configuration to replace the stock mainboard of the Anycubic Kobra 2 Max with a Manta M5P. The stock harness stays intact:
-you build adapters, so the original board can go back in at any time.
+English | [繁體中文](README.zh-Hant.md)
+
+Wiring and Klipper configuration to replace the stock mainboard of the Anycubic Kobra 2 Max with a Manta M5P. All signal
+cables are made new and run directly from each component to the M5P. Keep the old cables uncut, and the original board can go back in.
 
 > [!WARNING]
 > The wiring and configuration were derived from schematics, the stock firmware settings and published hardware documentation. The
@@ -12,9 +14,89 @@ you build adapters, so the original board can go back in at any time.
 
 - Manta M5P with a CB1 or CM4
 - Four TMC2209 driver modules with heat sinks
-- PHB 2.0 connectors with 24 and 14 pins, XH 2.54 and PH 2.0 connectors, Dupont housings (2x5, 2x5, 2x4), ferrules
-- Crimping tool and multimeter
+- The [connectors and wires](#connectors-and-wires) below
+- Crimping tool for XH, PH and Dupont contacts, a tool or vice for the IDC plug, ferrule crimping tool, multimeter
 - A mount for the M5P (137.5 x 95 mm). This repository contains no enclosure. Keep the mainboard fan blowing over the drivers
+
+### Connectors and wires
+
+The connectors on the components and on the M5P are all male, so every cable gets a **female plug on both ends**. Nothing has to be soldered
+except one splice. Quantities are exact, without spares.
+
+**Component side**
+
+| Female plug | Quantity | For | Contacts |
+|:------------|---------:|:----|---------:|
+| IDC 2.54, 2x9, with strain relief | 1 | Print head | 18, pressed on |
+| PH 2.0 housing, 6 pins | 5 | Motors X, Y, Z left, Z right, extruder | 20 |
+| PH 2.0 housing, 7 pins | 1 | Bed accelerometer | 7 |
+| PH 2.0 housing, 2 pins | 1 | Nozzle height switch | 2 |
+| XH 2.54 housing, 3 pins | 3 | X switch, Y switch, filament sensor | 6 |
+
+**M5P side**
+
+| Part | Quantity | For | Contacts |
+|:-----|---------:|:----|---------:|
+| XH 2.54 housing, 4 pins | 5 | M1, M2, M3A, M3B, M4 | 20 |
+| XH 2.54 housing, 3 pins | 4 | MIN1-MIN4 | 8 |
+| XH 2.54 housing, 2 pins | 3 | FAN0, FAN1, TH0 | 5 |
+| Dupont housing, 2x5 | 2 | EXP1, EXP2 | 7 |
+| Dupont housing, 2x4 | 1 | SPI | 7 |
+| Ferrule, 0.5 mm² | 2 | HE0, three ribbon wires each | |
+| Ring terminal | 2 | Earth screw of the power supply | |
+
+Female contacts in total: **39 XH, 29 PH, 14 Dupont**.
+
+**Cables**
+
+| Cable | Pieces | Wires | For |
+|:------|-------:|------:|:----|
+| Ribbon, 18 wires, 1.27 mm pitch, 28 AWG | 1 | 18 | Print head |
+| 4 wires, 24 AWG | 5 | 20 | Motors |
+| 7 wires, 26 AWG | 1 | 7 | Bed accelerometer |
+| 2 wires, 26 AWG | 4 | 8 | X switch, Y switch, filament sensor, nozzle height switch |
+| 1 wire, 22 AWG | 1 | 1 | Chassis ground of the X axis |
+| Short piece, 26 AWG | 1 | 1 | Splits the print head `GND` to TH0 and EXP1 |
+
+- Measure the length on the old cables, along their full path.
+- The print head, the X axis and the bed move. Use highly flexible cable there. Ordinary hook-up wire breaks after a while.
+- PH contacts take 24 AWG at most, with insulation up to 1.5 mm. Do not use thicker motor wire.
+- The bed thermistor and the mainboard fan have their own leads with XH plugs. They go straight into `TB` and `FAN`.
+- `POWER`, `HOTBED` and the thick bed wires stay as they are.
+
+> [!NOTE]
+> The type of the motor, switch and height switch plugs was determined from photos, partly of the Kobra 2 Pro. Measure the sockets on your
+> printer before you order, from the centre of the first pin to the centre of the last pin:
+>
+> | Socket | Pins fitted | Expected | Otherwise |
+> |:-------|------------:|:---------|:----------|
+> | Motors | 4 | 6.0 mm: PH 2.0 | 7.5 mm: XH 2.54 |
+> | Motors | 6 | 10.0 mm: PH 2.0 | 12.5 mm: XH 2.54 |
+> | X and Y switch | 3 | 5.0 mm: XH 2.54 | 4.0 mm: PH 2.0 |
+> | Nozzle height switch | 2 | 2.0 mm: PH 2.0 | 2.5 mm: XH 2.54 |
+> | Print head, one row | 9 | 20.3 mm: IDC 2.54 | 16.0 mm: IDC 2.0 |
+>
+> A motor socket can have six positions with only four pins fitted. Order the housing by the number of positions.
+
+### Identify the pins first
+
+The pin order of some components is not documented. The sheets show those connectors without pin numbers. Work with the printer unplugged.
+
+**With the old cables** (best): test continuity from each contact of the component plug to the plug on the stock mainboard, whose
+[pinout](https://github.com/codexnovus/reverse-engineering-the-kobra2-pro) is known, and copy that assignment.
+
+**Without the old cables**, measure on the component:
+
+| Component | How to find the pins |
+|:----------|:---------------------|
+| Motors | Two pins with a few Ω between them form a coil. Call the first pair `A1`, `A2` and the second `B1`, `B2`. Make both Z cables identical. A motor that turns the wrong way is corrected with `dir_pin` |
+| X and Y switch | `S` and `G` connect only while the switch is pressed. On the Y switch they are printed on the board |
+| Filament sensor | `S` and `G` connect only while filament is inserted |
+| Nozzle height switch | Both pins are connected at rest and open when pressed. The order does not matter |
+| Bed accelerometer | Printed on the board |
+| Print head | Pinout and orientation test on [sheet 3](assets/wiring/sheet-3.svg) |
+| Mainboard fan | Compare the polarity with `+` and `-` of `FAN` on the M5P. If it is reversed, swap the two contacts in the plug |
+| Chassis ground of the X axis | Follow the wire from X-CON 5L of the old cable to its end |
 
 ## Hardware support
 
@@ -29,7 +111,7 @@ you build adapters, so the original board can go back in at any time.
 | Part cooling, heat sink and mainboard fan | yes | Mainboard fan always runs |
 | Both accelerometers | yes, please verify | Each on its own SPI bus |
 | Silicone nozzle wiper | after setup | Measure its position and enter it in `_KOBRA_VARS` |
-| LIGHT header | optional | Uncomment `[output_pin light]` |
+| Light | optional | Connect a 24V light to `HE1` and uncomment `[output_pin light]` |
 | 4.3" stock display | no | Proprietary connection. Use an HDMI or DSI display with KlipperScreen |
 | WiFi and USB of the stock board | replaced | Provided by the CB1 or CM4 and the M5P |
 | Buzzer | no | Part of the stock mainboard |
@@ -40,16 +122,16 @@ Print the **[wiring diagram (PDF, 5 pages A4)](docs/wiring-diagram.pdf)** and ti
 
 | Sheet | Content |
 |:------|:--------|
-| [1](assets/wiring/sheet-1.svg) | Overview: where each stock plug goes, and all jumpers |
+| [1](assets/wiring/sheet-1.svg) | Overview: where each cable goes, and all jumpers |
 | [2](assets/wiring/sheet-2.svg) | Power and heated bed |
-| [3](assets/wiring/sheet-3.svg) | E-CON: print head |
-| [4](assets/wiring/sheet-4.svg) | X-CON and Y-CON |
-| [5](assets/wiring/sheet-5.svg) | Z motors, bed sensors, mainboard fan, light |
+| [3](assets/wiring/sheet-3.svg) | Print head and extruder motor |
+| [4](assets/wiring/sheet-4.svg) | X and Y axis, filament sensor |
+| [5](assets/wiring/sheet-5.svg) | Z motors, bed sensors, mainboard fan |
 
 ![Overview](assets/wiring/sheet-1.svg)
 
-`4L` means row 4, left column of a two-row connector, seen on the stock mainboard with the locking side on the right. A plug seen from its wire
-side is mirrored, so identify the first pin with a multimeter.
+`4L` means row 4, left column of the print head connector, seen into the header with the key notch on the left. The plug is the mirror image of
+the header. In the ribbon, neighbouring wires alternate between the two columns.
 
 ### Three things that can destroy hardware
 
@@ -82,9 +164,11 @@ Stop at the first step that fails. Unplug the printer for every change to the wi
 
 **1. Wires, power off, plugs not yet connected to the M5P**
 
-- [ ] Continuity from plug to plug for each wire, no short to a neighbour
-- [ ] E-CON `H+` to `H-`: about 10 Ω
-- [ ] E-CON `T0` to `GND` and T1 plug: about 100 kΩ at 25 °C
+- [ ] The print head passed the orientation test on sheet 3
+- [ ] Continuity from end to end for each wire, no short to a neighbour
+- [ ] Plug the cables in at the components, then measure the following at the M5P end
+- [ ] `H+` to `H-`: about 10 Ω
+- [ ] `T0` to `GND` and the bed thermistor plug: about 100 kΩ at 25 °C
 - [ ] Motors: a few Ω between `A1` and `A2` and between `B1` and `B2`, open between `A1` and `B1`
 - [ ] 24V and GND of every plug: no short
 
@@ -143,7 +227,7 @@ sensor has its own SPI bus here and runs at 1 MHz, like in the stock firmware.
 If the error appears for the print head, try this in order:
 
 1. Set `spi_speed: 500000` in `[lis2dw head]`.
-2. Shorten the adapter and twist `SCLK` with a GND wire.
+2. Split the ribbon as late as possible, so that the loose ends at the M5P stay short.
 3. Put a 47 Ω resistor into `SCLK` at the M5P end.
 4. Unplug `LEVEL` from EXP2 pin 7 only for the measurement, and do not home Z or probe meanwhile.
 
