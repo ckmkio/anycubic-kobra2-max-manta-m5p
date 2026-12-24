@@ -78,26 +78,29 @@ Female contacts in total: **39 XH, 29 PH, 14 Dupont**.
 >
 > A motor socket can have six positions with only four pins fitted. Order the housing by the number of positions.
 
-### Identify the pins first
+### Which wire goes into which hole
 
-The pin order of some components is not documented. Write your
-results into the numbered boxes on the sheets. Work with the printer unplugged.
+Keep the old cables next to you, uncut. Most plugs can be copied by looking at them.
 
-**With the old cables** (best): test continuity from each contact of the component plug to the plug on the stock mainboard, whose
-[pinout](https://github.com/codexnovus/reverse-engineering-the-kobra2-pro) is known, and copy that assignment.
-
-**Without the old cables**, measure on the component:
-
-| Component | How to find the pins |
-|:----------|:---------------------|
-| Motors | Two pins with a few Ω between them form a coil. Call the first pair `A1`, `A2` and the second `B1`, `B2`. Make both Z cables identical. A motor that turns the wrong way is corrected with `dir_pin` |
-| X and Y switch | `S` and `G` connect only while the switch is pressed. On the Y switch they are printed on the board |
-| Filament sensor | `S` and `G` connect only while filament is inserted |
-| Nozzle height switch | Both pins are connected at rest and open when pressed. The order does not matter |
-| Bed accelerometer | Printed on the board |
-| Print head | Pinout and orientation test on [sheet 3](assets/wiring/sheet-3.svg) |
+| Component | What to do |
+|:----------|:-----------|
+| Motors | Motor hole 1 to M5P hole 1, 3 to 2, 4 to 3 and 6 to 4. Holes 2 and 5 of the motor plug stay empty. Check this against the old plug: if its wires sit in other holes, use those in the same order |
+| X switch, filament sensor | Use the same two holes as the old plug. It does not matter which of the two wires is which |
+| Y switch | `S` and `G`, printed on its board |
+| Nozzle height switch | Two wires, either way round |
+| Bed accelerometer | Printed on its board |
+| Print head | Pinout and orientation test on [sheet 3](assets/wiring/sheet-3.svg). Do not skip the test |
 | Mainboard fan | Compare the polarity with `+` and `-` of `FAN` on the M5P. If it is reversed, swap the two contacts in the plug |
 | Chassis ground of the X axis | Follow the wire from X-CON 5L of the old cable to its end |
+
+Holes 1, 3, 4 and 6 come from a photo of the stock cable of a Kobra Neo. They are not confirmed for the Kobra 2 Max, so the old plug decides:
+
+- The motor turns the wrong way: add or remove `!` at `dir_pin`.
+- The motor only vibrates: switch the power off and swap the wires in holes 2 and 3 of the M5P plug.
+- A socket with six pins is normal. The stock cable uses four of them.
+- Make both Z cables identical. The old Z cables also fit `M3A` and `M3B` directly if they are long enough.
+
+Never plug or unplug a motor while the printer is powered. This destroys the driver.
 
 ## Hardware support
 
@@ -136,22 +139,23 @@ the header. In the ribbon, neighbouring wires alternate between the two columns.
 
 ### Direction of the PH and XH plugs
 
-The sheets show each socket with a thick wall. The gaps in the wall are the notches, and they always point **up**. On sheet 1, white marks show the
-side of the notches on the M5P. Hold the plug with the ribs up and the **wires towards you**: the positions are then in the same order as in
-the drawing. Seen from the hole side, the order is mirrored.
+Sheets 3 to 5 show both plugs of each cable with all their holes. Hold the plug with the **wires towards you** and the **ribs on the left**. The
+holes are then in the same order as in the drawing, from top to bottom. Seen from the other side, the order is mirrored.
 
-With the notches up, from left to right:
+| M5P plug | Hole 1 (top) | Hole 2 | Hole 3 | Hole 4 | Notches on the board |
+|:---------|:-------------|:-------|:-------|:-------|:---------------------|
+| M1, M2, M3A, M3B, M4 | motor hole 1 | motor hole 3 | motor hole 4 | motor hole 6 | left |
+| MIN1-MIN4 | empty | GND | signal | | right |
+| FAN0, FAN | - | + | | | right |
+| FAN1 | - | empty | | | right |
+| TH0, TB | signal | GND | | | top |
 
-| M5P socket | 1 | 2 | 3 | 4 | Notches on the board |
-|:-----------|:--|:--|:--|:--|:---------------------|
-| M1, M2, M3A, M3B, M4 | 1B | 1A | 2A | 2B | left |
-| MIN1-MIN4 | signal | GND | 5V, empty | | right |
-| FAN0, FAN1, FAN | + | - | | | right |
-| TH0, TB | GND | signal | | | top |
+The hole numbers are counted from the top in this position. They are not the numbers moulded into some housings.
+The ribs of the plug go into the notches of the socket. "Notches on the board" refers to the board oriented as on sheet 1, where white marks show
+them. `EXP1`, `EXP2` and `SPI` have two rows of holes: the wires carry the hole number, and the small grid next to them shows where that hole is.
 
-"Notches on the board" refers to the board oriented as on sheet 1. On components without a documented pin order, the drawing has numbered
-boxes: measure, then write the pin names in. The order `S`, `G`, `V` of the Y switch comes from a photo of the Kobra 2 Pro, so compare it with
-the print on your board. The bed accelerometer has no notch drawing. Follow the print on its board.
+The order `V`, `G`, `S` of the Y switch comes from a photo of the Kobra 2 Pro, so compare it with the print on your board. For the bed
+accelerometer, follow the print on its board.
 
 ### Three things that can destroy hardware
 
@@ -189,7 +193,7 @@ Stop at the first step that fails. Unplug the printer for every change to the wi
 - [ ] Plug the cables in at the components, then measure the following at the M5P end
 - [ ] `H+` to `H-`: about 10 Ω
 - [ ] `T0` to `GND` and the bed thermistor plug: about 100 kΩ at 25 °C
-- [ ] Motors: a few Ω between `A1` and `A2` and between `B1` and `B2`, open between `A1` and `B1`
+- [ ] Motor plugs: a few Ω between `1A` and `1B` and between `2A` and `2B`, open between `1A` and `2A`
 - [ ] 24V and GND of every plug: no short
 
 **2. Board only**

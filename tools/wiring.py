@@ -27,45 +27,72 @@ CYAN, PINK, BROWN, GREY = "#00838f", "#c2185b", "#6d4c41", "#9e9e9e"
 # Connectors on the components. All of them are male, so the cable has a female
 # plug on both ends. Names and print head pins: codexnovus (see README).
 # PRINT HEAD is drawn as seen into the header, with the key notch on the left.
-MOTOR_PINS = [("A1",), ("A2",), ("B1",), ("B2",)]
-MOTOR_PLUG = "6-way PH 2.0, 4 contacts"
+# Holes of a motor plug, counted from the top, plug held as on the sheets.
+# The stock cable of the Kobra Neo uses 1, 3, 4 and 6; coils 1+3 and 4+6.
+MOTOR_PINS = [("1",), ("3",), ("4",), ("6",)]
+MOTOR_PLUG = "6-hole PH 2.0"
+CONTACT = [("wire 1",), ("wire 2",)]
 STOCK = {
     "PRINT HEAD": [("MISO", "T0"), ("SCLK", "LEVEL"), ("MOSI", "CS"),
                    ("GND", "5V"), ("CH-GND", "F1"), ("F0", "24V"),
                    ("H-", "H-"), ("H-", "H+"), ("H+", "H+")],
     "E MOTOR": MOTOR_PINS, "X MOTOR": MOTOR_PINS, "Y MOTOR": MOTOR_PINS,
     "Z MOTOR L": MOTOR_PINS, "Z MOTOR R": MOTOR_PINS,
-    "X SWITCH": [("S",), ("G",)],
+    "X SWITCH": CONTACT,
     "Y SWITCH": [("S",), ("G",)],
-    "FILAMENT": [("S",), ("G",)],
+    "FILAMENT": CONTACT,
     "X CHASSIS": [("CH-GND",)],
     "BED ACCEL": [("5V",), ("GND",), ("CS",), ("SCLK",), ("MISO",),
                   ("MOSI",), ("GND",)],
-    "HEIGHT SW": [("S",), ("GND",)],
+    "HEIGHT SW": CONTACT,
     "BED NTC": [("T1",), ("GND",)],
     "BOARD FAN": [("FAN+",), ("FAN-",)],
 }
 PLUG = {
     "PRINT HEAD": "2x9 IDC 2.54", "E MOTOR": MOTOR_PLUG,
     "X MOTOR": MOTOR_PLUG, "Y MOTOR": MOTOR_PLUG, "Z MOTOR L": MOTOR_PLUG,
-    "Z MOTOR R": MOTOR_PLUG, "X SWITCH": "3-way XH 2.54",
-    "Y SWITCH": "3-way XH 2.54, V empty", "FILAMENT": "3-way XH 2.54",
-    "X CHASSIS": "as on the old cable", "BED ACCEL": "7-way PH 2.0, order as printed on the board",
-    "HEIGHT SW": "2-way PH 2.0", "BED NTC": "own lead, XH 2.54",
+    "Z MOTOR R": MOTOR_PLUG, "X SWITCH": "3-hole XH 2.54",
+    "Y SWITCH": "3-hole XH 2.54", "FILAMENT": "3-hole XH 2.54",
+    "X CHASSIS": "as on the old cable", "BED ACCEL": "7-hole PH 2.0",
+    "HEIGHT SW": "2-hole PH 2.0", "BED NTC": "own lead, XH 2.54",
     "BOARD FAN": "own lead, XH 2.54",
 }
-# Position on the connector is not documented: identify by measurement, so the
-# drawing shows signal names without pin numbers.
+# Connectors whose pins are called by name instead of a position number
 MEASURE = {name for name in STOCK
            if name not in ("PRINT HEAD", "BED ACCEL")}
-# Component sockets drawn with the notches up, left to right. Positions without
-# a name are not documented: the sheet leaves a box to write the pin in.
-KEYED = {
-    "E MOTOR": [None] * 6, "X MOTOR": [None] * 6, "Y MOTOR": [None] * 6,
-    "Z MOTOR L": [None] * 6, "Z MOTOR R": [None] * 6,
-    "X SWITCH": [None] * 3, "Y SWITCH": ["S", "G", "V"],
-    "FILAMENT": [None] * 3, "HEIGHT SW": [None] * 2,
-}
+
+# Component plugs, holes from top to bottom: wires towards you, ribs on the
+# left. None is a hole that stays empty.
+HOLES = {name: ["1", None, "3", "4", None, "6"]
+         for name in STOCK if "MOTOR" in name}
+HOLES.update({
+    "X SWITCH": [None, "wire 2", "wire 1"],
+    "Y SWITCH": [None, "G", "S"],
+    "FILAMENT": [None, "wire 2", "wire 1"],
+    "HEIGHT SW": ["wire 2", "wire 1"],
+    "BED ACCEL": ["1", "2", "3", "4", "5", "6", "7"],
+    "BED NTC": ["T1", "GND"], "BOARD FAN": ["FAN-", "FAN+"],
+    "X CHASSIS": ["CH-GND"],
+})
+HOLE_TEXT = {"Y SWITCH": ["empty", "G", "S"],
+             "BED ACCEL": [row[0] for row in STOCK["BED ACCEL"]],
+             "BOARD FAN": ["-", "+"]}
+# Hints next to the component name
+HINTS = {name: ["Old plug has wires in other holes?",
+                "Then use those, in the same order.",
+                "Only vibrates? Power off, then swap",
+                "the wires of holes 3 and 4."]
+         for name in STOCK if "MOTOR" in name}
+HINTS.update({
+    "X SWITCH": ["Old plug uses other holes?", "Then use those two holes."],
+    "Y SWITCH": ["G and S: print on its board.", "V stays empty."],
+    "FILAMENT": ["Use the two holes that have", "a wire in the old plug."],
+    "HEIGHT SW": ["Either wire in either hole."],
+    "BED ACCEL": ["Follow the print on its board,", "starting at 5V."],
+    "BED NTC": ["Plug in the existing lead."],
+    "BOARD FAN": ["Existing lead. Check + and -."],
+    "X CHASSIS": ["End as on the old cable."],
+})
 # M5P sockets: side of the notches, board oriented as on sheet 1. Source:
 # "BIGTREETECH MANTA M5P V1.0-SIZE-top.pdf"
 NOTCH = {"M1": "left", "M2": "left", "M3A": "left", "M3B": "left",
@@ -94,14 +121,15 @@ OWN = "own lead"
 
 def motor():
     """Rows of a motor connector in the order of the M5P terminals."""
-    return [("2B", ["B2"], PURPLE, MOTOR_AWG, None),
-            ("2A", ["B1"], BLUE, MOTOR_AWG, None),
-            ("1A", ["A1"], GREEN, MOTOR_AWG, None),
-            ("1B", ["A2"], YELLOW, MOTOR_AWG, None)]
+    return [("2B", ["1"], PURPLE, MOTOR_AWG, None),
+            ("2A", ["3"], BLUE, MOTOR_AWG, None),
+            ("1A", ["4"], GREEN, MOTOR_AWG, None),
+            ("1B", ["6"], YELLOW, MOTOR_AWG, None)]
 
 
-def switch(pin, option, colour=CYAN, ground="G"):
-    return [(pin, ["S"], colour, SIGNAL, option),
+def switch(pin, option, colour=CYAN, wires=("wire 1", "wire 2")):
+    signal, ground = wires
+    return [(pin, [signal], colour, SIGNAL, option),
             ("GND", [ground], BLACK, SIGNAL, None),
             ("5V", None, GREY, "", None)]
 
@@ -152,7 +180,7 @@ HARNESS = {
             ("PE", ["CH-GND"], GREEN, "22 AWG", None)])]),
         ("Y MOTOR", [("M2", "XH 2.54, driver slot 2", motor())]),
         ("Y SWITCH", [("MIN2", "XH 2.54, no DIAG jumper",
-                       switch("PD2", "stepper_y.endstop_pin"))]),
+                       switch("PD2", "stepper_y.endstop_pin", wires="SG"))]),
     ],
     "Z axis, bed and fan": [
         ("Z MOTOR L", [("M3A", "XH 2.54, driver slot 3", motor())]),
@@ -166,7 +194,7 @@ HARNESS = {
             ("6 PB14", ["5"], GREEN, SIGNAL, "lis2dw bed.MISO"),
             ("8 GND", ["7"], BLACK, SIGNAL, None)])]),
         ("HEIGHT SW", [("MIN3", "XH 2.54, no DIAG jumper", switch(
-            "PC3", "stepper_z.endstop_pin", ground="GND"))]),
+            "PC3", "stepper_z.endstop_pin"))]),
         ("BED NTC", [("TB", "plug in directly", [
             ("GND", ["GND"], BLACK, OWN, None),
             ("PA0", ["T1"], BROWN, OWN, "heater_bed.sensor_pin")])]),
@@ -328,11 +356,6 @@ def draw_stock(sheet, x, y, stock, colours):
             sheet.text(x + (j + 1) * cell - 6, y + i * step + step / 2 + 5,
                        name, 13, "#212121" if colour else "#9e9e9e", "end",
                        bool(colour))
-    if stock in KEYED:
-        names = {name: colours[name] for row in rows for name in row}
-        cells = [(name or str(i + 1), names.get(name))
-                 for i, name in enumerate(KEYED[stock])]
-        draw_keyed(sheet, x + 134, y + 6, cells, 27, None in KEYED[stock])
     notes = NOTES.get(stock, [])
     for i, note in enumerate(notes):
         sheet.text(x, y + len(rows) * step + 26 + i * 19, note, 14, "#b71c1c")
@@ -346,36 +369,34 @@ GRIDS = {
 }
 
 
-def draw_keyed(sheet, x, y, cells, cell, write=False):
-    """Socket with the notches up. cells: (label, colour or None)."""
-    width, height = len(cells) * cell, 26
+PITCH = 25
+
+
+def draw_plug(sheet, x, y, cells, ribs=True, holes_right=False):
+    """Plug seen from the wire side with the ribs on the left.
+
+    cells from top to bottom: (label, colour or None for an empty hole).
+    holes_right puts the labels on the left, clear of wires to the right."""
+    hole_x, text_x = (x + 48, x + 25) if holes_right else (x + 8, x + 50)
+    height = len(cells) * PITCH
+    sheet.rect(x, y - 4, 74, height + 8, "#fafafa", BLACK, 3, 3)
+    if ribs:
+        inset = 14 if len(cells) > 1 else height / 2
+        for ry in (y + inset - 1, y + height - inset + 1):
+            sheet.rect(x - 9, ry - 5, 9, 10, BLACK)
     for i, (label, colour) in enumerate(cells):
-        sheet.rect(x + i * cell, y, cell, height, colour or "#fff", "#616161")
-        sheet.text(x + (i + 0.5) * cell, y + 18, label, 12,
-                   "#fff" if colour else "#757575", "middle", bool(colour))
-        if write:
-            sheet.rect(x + i * cell, y + height, cell, 22, "#fff", "#bdbdbd")
-    # Socket wall, open at the two notches
-    sheet.line([(x - 4, y - 5), (x - 4, y + height + 4),
-                (x + width + 4, y + height + 4), (x + width + 4, y - 5)]
-               if not write else
-               [(x - 4, y - 5), (x - 4, y + height)], BLACK, 3)
-    if write:
-        sheet.line([(x + width + 4, y - 5), (x + width + 4, y + height)],
-                   BLACK, 3)
-    gap, centre = 10, x + width / 2
-    offset = width / 2 - cell / 2 if len(cells) > 2 else width / 2 - 8
-    for x0, x1 in ((x - 5, centre - offset - gap / 2),
-                   (centre - offset + gap / 2, centre + offset - gap / 2),
-                   (centre + offset + gap / 2, x + width + 5)):
-        sheet.line([(x0, y - 5), (x1, y - 5)], BLACK, 3)
+        cy = y + (i + 0.5) * PITCH
+        sheet.rect(hole_x, cy - 9, 18, 18, colour or "#fff",
+                   BLACK if colour else "#bdbdbd", 1.5)
+        sheet.text(hole_x + 9, cy + 5, str(i + 1), 13,
+                   "#fff" if colour else "#9e9e9e", "middle", bool(colour))
+        sheet.text(text_x, cy + 5, label, 13,
+                   "#212121" if colour else "#9e9e9e", "middle", bool(colour))
 
 
-def draw_m5p(sheet, x, y, connector, rows):
-    """M5P socket turned so that the notches point up."""
-    order = rows[::-1] if NOTCH[connector] == "left" else rows
-    cells = [(row[0].split()[0], row[2] if row[1] else None) for row in order]
-    draw_keyed(sheet, x, y, cells, 32 if len(cells) == 4 else 38)
+def plug_rows(connector, rows):
+    """Rows in the order of the holes, ribs on the left."""
+    return rows if NOTCH.get(connector, "left") == "left" else rows[::-1]
 
 
 def draw_grid(sheet, x, y, connector, rows):
@@ -395,59 +416,122 @@ def draw_grid(sheet, x, y, connector, rows):
                        bool(colour))
 
 
+def draw_wire(sheet, x0, x1, y, colour, wire, y0=None):
+    """Wire that ends at height y; y0 is its height at the left plug."""
+    y0 = y if y0 is None else y0
+    sheet.line([(x0, y0), (420, y0), (530, y), (x1, y)] if y0 != y
+               else [(x0, y), (x1, y)], colour, 6 if wire.startswith("3x") else 4)
+    width = len(wire) * 6.4 + 12
+    mid = 760
+    sheet.rect(mid - width / 2, y - 9, width, 18, "#ffffff")
+    sheet.text(mid, y + 4, wire, 12, "#555", "middle")
+    sheet.rect(560, y - 7, 14, 14, "#fff", "#616161")
+
+
+def terminal_text(connector, row):
+    """Plain label next to a hole of an M5P plug."""
+    if not row[1]:
+        return "empty"
+    if connector == "HE0":
+        return {"VBB": "+", "PC5": "-"}[row[0]]
+    if connector in ("M1", "M2", "M3A", "M3B", "M4"):
+        return ""
+    name = row[0].split()[0]
+    return "signal" if re.fullmatch(r"P[A-F]\d+", name) else name
+
+
+def draw_target(sheet, y, connector, note, rows):
+    """M5P plug with its name. Returns the y position of each row."""
+    x, positions = 1010, {}
+    for i, row in enumerate(rows):
+        positions[row[0]] = y + (i + 0.5) * PITCH
+    cells = [(terminal_text(connector, row), row[2] if row[1] else None)
+             for row in rows]
+    if connector in GRIDS:
+        # Two rows of holes: number the wires, the grid shows the real plug
+        for terminal, _, colour, _, _ in rows:
+            cy = positions[terminal]
+            sheet.rect(x + 8, cy - 11, 66, 22, colour, BLACK, 1.5, 3)
+            sheet.text(x + 41, cy + 5, "hole " + terminal.split()[0], 13,
+                       "#fff", "middle", True)
+    else:
+        draw_plug(sheet, x, y, cells, connector in NOTCH)
+    sheet.text(x + 90, y + 15, connector, 18, bold=True)
+    sheet.text(x + 90, y + 33, note, 12, "#555")
+    if connector in GRIDS:
+        draw_grid(sheet, 1304, y + 6, connector, rows)
+        sheet.text(1304, y + 6 + len(GRIDS[connector]) * 24 + 16,
+                   "wires to you, key up" if connector in NOTCH
+                   else "board as on sheet 1", 13, "#b71c1c")
+    return positions
+
+
+def direct_cable(sheet, y, stock, targets):
+    """One component plug wired hole by hole to one M5P plug."""
+    (connector, note, rows), = targets
+    rows = plug_rows(connector, rows)
+    colours = pin_colours(targets)
+    holes = HOLES[stock]
+    if connector == "SPI":
+        rows = sorted(rows, key=lambda row: holes.index(row[1][0]))
+    # Centre the smaller plug if one of them has more holes
+    lead = (len(holes) - len(rows)) / 2 if "MOTOR" in stock else \
+        len(holes) - len(rows)
+    left, right = y + max(-lead, 0) * PITCH, y + max(lead, 0) * PITCH
+    text = HOLE_TEXT.get(stock, [""] * len(holes))
+    draw_plug(sheet, 330, left, [
+        (label if label or pin else "empty", colours.get(pin))
+        for label, pin in zip(text, holes)],
+        stock not in ("BED ACCEL", "X CHASSIS"), holes_right=True)
+    sheet.text(40, y + 15, stock, 19, bold=True)
+    sheet.text(40, y + 33, PLUG[stock], 13, "#555")
+    for i, hint in enumerate(HINTS[stock]):
+        sheet.text(40, y + 54 + i * 17, hint, 13, "#b71c1c")
+    positions = draw_target(sheet, right, connector, note, rows)
+    for terminal, pins, colour, wire, _ in rows:
+        if pins:
+            start = left + (holes.index(pins[0]) + 0.5) * PITCH
+            draw_wire(sheet, 396, 1018, positions[terminal], colour, wire,
+                      start)
+    return max(left + len(holes) * PITCH, right + len(rows) * PITCH,
+               y + 40 + len(HINTS[stock]) * 17)
+
+
+def head_cable(sheet, y, stock, targets):
+    height = draw_stock(sheet, 40, y + 12, stock, pin_colours(targets))
+    bottom = y + 12 + height
+    for connector, note, rows in targets:
+        rows = plug_rows(connector, rows)
+        positions = draw_target(sheet, y, connector, note, rows)
+        for terminal, pins, colour, wire, _ in rows:
+            if pins:
+                ry = positions[terminal]
+                draw_wire(sheet, 500, 1018, ry, colour, wire)
+                sheet.text(490, ry + 5, "%s  %s" % (
+                    " + ".join(pins), signal_name(stock, pins[0])), 14,
+                    anchor="end", bold=True)
+        y += max(len(rows), 2) * PITCH + 17
+    return max(y, bottom)
+
+
 def harness_sheet(number, title, stocks):
     sheet = Sheet(number, title,
-                  "Left: connector on the component. No pin number means: "
-                  "identify the pin with a multimeter (README). Right: Manta "
-                  "M5P, in board order.")
-    left = y = 118
+                  "Left: plug for the component. Right: plug for the Manta "
+                  "M5P. Every wire goes from hole to hole as drawn.")
+    sheet.text(40, 108, "PH and XH plugs: wires towards you, ribs (black tabs) "
+               "on the left. Hole 1 is then at the top, as in the drawing.", 16, "#b71c1c", bold=True)
+    y = 138
     for stock, targets in stocks:
-        start = y
-        height = draw_stock(sheet, 40, left + 12, stock, pin_colours(targets))
-        for connector, note, rows in targets:
-            box = 23 + len(rows) * 23.5
-            sheet.rect(990, y, 300, box, "#f5f5f5", "#424242", r=5)
-            sheet.text(1000, y + 17, connector, 15, bold=True)
-            sheet.text(1282, y + 17, note, 12, "#555", "end")
-            for i, (terminal, pins, colour, wire, _) in enumerate(rows):
-                ry = y + 23 + i * 23.5 + 10
-                sheet.text(1016, ry + 5, terminal, 14,
-                           "#212121" if pins else "#9e9e9e", bold=bool(pins))
-                if not pins:
-                    sheet.text(1282, ry + 5, "leave empty", 12, "#9e9e9e",
-                               "end")
-                    continue
-                name = signal_name(stock, pins[0])
-                label = (name if stock in MEASURE
-                         else "%s  %s" % (" + ".join(pins), name))
-                sheet.line([(620, ry), (1000, ry)], colour,
-                           6 if wire.startswith("3x") else 4)
-                sheet.circle(1003, ry, 6, colour)
-                sheet.circle(617, ry, 6, colour)
-                sheet.text(600, ry + 5, label, 14, anchor="end", bold=True)
-                sheet.text(400, ry + 5, stock, 13, "#757575")
-                width = len(wire) * 6.4 + 12
-                sheet.rect(825 - width / 2, ry - 9, width, 18, "#ffffff")
-                sheet.text(825, ry + 4, wire, 12, "#555", "middle")
-                sheet.rect(362, ry - 7, 14, 14, "#fff", "#616161")
-            if connector in GRIDS:
-                draw_grid(sheet, 1304, y + 6, connector, rows)
-            elif connector in NOTCH:
-                draw_m5p(sheet, 1306, y + 14, connector, rows)
-            y += box + 9
-        left = y = max(y, left + 12 + height) + 12
+        draw = direct_cable if stock in HOLES else head_cable
+        y = draw(sheet, y, stock, targets) + 14
         if stock != stocks[-1][0]:
-            sheet.line([(40, y - 9), (1440, y - 9)], "#bdbdbd", 1.5, "6 5")
-        assert start < y
+            sheet.line([(40, y), (1440, y)], "#bdbdbd", 1.5, "6 5")
+        y += 16
     unused = [(s, pin_id(s, i, j)) for s, targets in stocks
               for i, row in enumerate(STOCK[s]) for j in range(len(row))
               if pin_id(s, i, j) not in pin_colours(targets)]
     assert not unused, unused
-    assert y < 978, (title, y)
-    sheet.text(40, 1000, "Sockets with thick walls: gaps = notches (PH: opening), "
-               "seen into the socket. This equals the plug seen from the wire "
-               "side with its ribs up. Seen from the hole side, it is mirrored.", 14,
-               "#b71c1c")
+    assert y < 1010, (title, y)
     sheet.text(40, 1024, "Tick a box when the wire passed the continuity test "
                "from end to end and shows no short to its neighbours.",
                14, "#555")

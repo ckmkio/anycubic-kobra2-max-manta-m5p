@@ -1,410 +1,343 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1480" height="1040" viewBox="0 0 1480 1040" font-family="Helvetica, Arial, sans-serif">
 <rect x="0.0" y="0.0" width="1480.0" height="1040.0" rx="0" fill="#ffffff" stroke="none" stroke-width="1.5"/>
 <text x="40.0" y="52.0" font-size="28" fill="#212121" text-anchor="start" font-weight="bold">Print head</text>
-<text x="40.0" y="80.0" font-size="15" fill="#555" text-anchor="start">Left: connector on the component. No pin number means: identify the pin with a multimeter (README). Right: Manta M5P, in board order.</text>
+<text x="40.0" y="80.0" font-size="15" fill="#555" text-anchor="start">Left: plug for the component. Right: plug for the Manta M5P. Every wire goes from hole to hole as drawn.</text>
 <text x="1440.0" y="52.0" font-size="18" fill="#555" text-anchor="end">Sheet 3</text>
 <text x="1440.0" y="76.0" font-size="14" fill="#555" text-anchor="end">Kobra 2 Max / Manta M5P</text>
-<text x="40.0" y="130.0" font-size="19" fill="#212121" text-anchor="start" font-weight="bold">PRINT HEAD</text>
-<text x="40.0" y="148.0" font-size="13" fill="#555" text-anchor="start">2x9 IDC 2.54</text>
-<rect x="31.0" y="252.5" width="9.0" height="54.0" rx="0" fill="#212121" stroke="none" stroke-width="1.5"/>
-<rect x="40.0" y="158.0" width="108.0" height="27.0" rx="0" fill="#ffffff" stroke="#616161" stroke-width="1.5"/>
-<rect x="43.0" y="162.0" width="7.0" height="19.0" rx="0" fill="#2e7d32" stroke="none" stroke-width="1.5"/>
-<text x="55.0" y="176.5" font-size="12" fill="#757575" text-anchor="start">1L</text>
-<text x="142.0" y="176.5" font-size="13" fill="#212121" text-anchor="end" font-weight="bold">MISO</text>
-<rect x="148.0" y="158.0" width="108.0" height="27.0" rx="0" fill="#ffffff" stroke="#616161" stroke-width="1.5"/>
-<rect x="151.0" y="162.0" width="7.0" height="19.0" rx="0" fill="#6d4c41" stroke="none" stroke-width="1.5"/>
-<text x="163.0" y="176.5" font-size="12" fill="#757575" text-anchor="start">1R</text>
-<text x="250.0" y="176.5" font-size="13" fill="#212121" text-anchor="end" font-weight="bold">T0</text>
-<rect x="40.0" y="185.0" width="108.0" height="27.0" rx="0" fill="#ffffff" stroke="#616161" stroke-width="1.5"/>
-<rect x="43.0" y="189.0" width="7.0" height="19.0" rx="0" fill="#c9a400" stroke="none" stroke-width="1.5"/>
-<text x="55.0" y="203.5" font-size="12" fill="#757575" text-anchor="start">2L</text>
-<text x="142.0" y="203.5" font-size="13" fill="#212121" text-anchor="end" font-weight="bold">SCLK</text>
-<rect x="148.0" y="185.0" width="108.0" height="27.0" rx="0" fill="#ffffff" stroke="#616161" stroke-width="1.5"/>
-<rect x="151.0" y="189.0" width="7.0" height="19.0" rx="0" fill="#00838f" stroke="none" stroke-width="1.5"/>
-<text x="163.0" y="203.5" font-size="12" fill="#757575" text-anchor="start">2R</text>
-<text x="250.0" y="203.5" font-size="13" fill="#212121" text-anchor="end" font-weight="bold">LEVEL</text>
-<rect x="40.0" y="212.0" width="108.0" height="27.0" rx="0" fill="#ffffff" stroke="#616161" stroke-width="1.5"/>
-<rect x="43.0" y="216.0" width="7.0" height="19.0" rx="0" fill="#1565c0" stroke="none" stroke-width="1.5"/>
-<text x="55.0" y="230.5" font-size="12" fill="#757575" text-anchor="start">3L</text>
-<text x="142.0" y="230.5" font-size="13" fill="#212121" text-anchor="end" font-weight="bold">MOSI</text>
-<rect x="148.0" y="212.0" width="108.0" height="27.0" rx="0" fill="#ffffff" stroke="#616161" stroke-width="1.5"/>
-<rect x="151.0" y="216.0" width="7.0" height="19.0" rx="0" fill="#7b1fa2" stroke="none" stroke-width="1.5"/>
-<text x="163.0" y="230.5" font-size="12" fill="#757575" text-anchor="start">3R</text>
-<text x="250.0" y="230.5" font-size="13" fill="#212121" text-anchor="end" font-weight="bold">CS</text>
-<rect x="40.0" y="239.0" width="108.0" height="27.0" rx="0" fill="#ffffff" stroke="#616161" stroke-width="1.5"/>
-<rect x="43.0" y="243.0" width="7.0" height="19.0" rx="0" fill="#212121" stroke="none" stroke-width="1.5"/>
-<text x="55.0" y="257.5" font-size="12" fill="#757575" text-anchor="start">4L</text>
-<text x="142.0" y="257.5" font-size="13" fill="#212121" text-anchor="end" font-weight="bold">GND</text>
-<rect x="148.0" y="239.0" width="108.0" height="27.0" rx="0" fill="#ffffff" stroke="#616161" stroke-width="1.5"/>
-<rect x="151.0" y="243.0" width="7.0" height="19.0" rx="0" fill="#ef6c00" stroke="none" stroke-width="1.5"/>
-<text x="163.0" y="257.5" font-size="12" fill="#757575" text-anchor="start">4R</text>
-<text x="250.0" y="257.5" font-size="13" fill="#212121" text-anchor="end" font-weight="bold">5V</text>
-<rect x="40.0" y="266.0" width="108.0" height="27.0" rx="0" fill="#ffffff" stroke="#616161" stroke-width="1.5"/>
-<rect x="43.0" y="270.0" width="7.0" height="19.0" rx="0" fill="#2e7d32" stroke="none" stroke-width="1.5"/>
-<text x="55.0" y="284.5" font-size="12" fill="#757575" text-anchor="start">5L</text>
-<text x="142.0" y="284.5" font-size="13" fill="#212121" text-anchor="end" font-weight="bold">CH-GND</text>
-<rect x="148.0" y="266.0" width="108.0" height="27.0" rx="0" fill="#ffffff" stroke="#616161" stroke-width="1.5"/>
-<rect x="151.0" y="270.0" width="7.0" height="19.0" rx="0" fill="#c2185b" stroke="none" stroke-width="1.5"/>
-<text x="163.0" y="284.5" font-size="12" fill="#757575" text-anchor="start">5R</text>
-<text x="250.0" y="284.5" font-size="13" fill="#212121" text-anchor="end" font-weight="bold">F1</text>
-<rect x="40.0" y="293.0" width="108.0" height="27.0" rx="0" fill="#ffffff" stroke="#616161" stroke-width="1.5"/>
-<rect x="43.0" y="297.0" width="7.0" height="19.0" rx="0" fill="#00838f" stroke="none" stroke-width="1.5"/>
-<text x="55.0" y="311.5" font-size="12" fill="#757575" text-anchor="start">6L</text>
-<text x="142.0" y="311.5" font-size="13" fill="#212121" text-anchor="end" font-weight="bold">F0</text>
-<rect x="148.0" y="293.0" width="108.0" height="27.0" rx="0" fill="#ffffff" stroke="#616161" stroke-width="1.5"/>
-<rect x="151.0" y="297.0" width="7.0" height="19.0" rx="0" fill="#d32f2f" stroke="none" stroke-width="1.5"/>
-<text x="163.0" y="311.5" font-size="12" fill="#757575" text-anchor="start">6R</text>
-<text x="250.0" y="311.5" font-size="13" fill="#212121" text-anchor="end" font-weight="bold">24V</text>
-<rect x="40.0" y="320.0" width="108.0" height="27.0" rx="0" fill="#ffffff" stroke="#616161" stroke-width="1.5"/>
-<rect x="43.0" y="324.0" width="7.0" height="19.0" rx="0" fill="#212121" stroke="none" stroke-width="1.5"/>
-<text x="55.0" y="338.5" font-size="12" fill="#757575" text-anchor="start">7L</text>
-<text x="142.0" y="338.5" font-size="13" fill="#212121" text-anchor="end" font-weight="bold">H-</text>
-<rect x="148.0" y="320.0" width="108.0" height="27.0" rx="0" fill="#ffffff" stroke="#616161" stroke-width="1.5"/>
-<rect x="151.0" y="324.0" width="7.0" height="19.0" rx="0" fill="#212121" stroke="none" stroke-width="1.5"/>
-<text x="163.0" y="338.5" font-size="12" fill="#757575" text-anchor="start">7R</text>
-<text x="250.0" y="338.5" font-size="13" fill="#212121" text-anchor="end" font-weight="bold">H-</text>
-<rect x="40.0" y="347.0" width="108.0" height="27.0" rx="0" fill="#ffffff" stroke="#616161" stroke-width="1.5"/>
-<rect x="43.0" y="351.0" width="7.0" height="19.0" rx="0" fill="#212121" stroke="none" stroke-width="1.5"/>
-<text x="55.0" y="365.5" font-size="12" fill="#757575" text-anchor="start">8L</text>
-<text x="142.0" y="365.5" font-size="13" fill="#212121" text-anchor="end" font-weight="bold">H-</text>
-<rect x="148.0" y="347.0" width="108.0" height="27.0" rx="0" fill="#ffffff" stroke="#616161" stroke-width="1.5"/>
-<rect x="151.0" y="351.0" width="7.0" height="19.0" rx="0" fill="#d32f2f" stroke="none" stroke-width="1.5"/>
-<text x="163.0" y="365.5" font-size="12" fill="#757575" text-anchor="start">8R</text>
-<text x="250.0" y="365.5" font-size="13" fill="#212121" text-anchor="end" font-weight="bold">H+</text>
-<rect x="40.0" y="374.0" width="108.0" height="27.0" rx="0" fill="#ffffff" stroke="#616161" stroke-width="1.5"/>
-<rect x="43.0" y="378.0" width="7.0" height="19.0" rx="0" fill="#d32f2f" stroke="none" stroke-width="1.5"/>
-<text x="55.0" y="392.5" font-size="12" fill="#757575" text-anchor="start">9L</text>
-<text x="142.0" y="392.5" font-size="13" fill="#212121" text-anchor="end" font-weight="bold">H+</text>
-<rect x="148.0" y="374.0" width="108.0" height="27.0" rx="0" fill="#ffffff" stroke="#616161" stroke-width="1.5"/>
-<rect x="151.0" y="378.0" width="7.0" height="19.0" rx="0" fill="#d32f2f" stroke="none" stroke-width="1.5"/>
-<text x="163.0" y="392.5" font-size="12" fill="#757575" text-anchor="start">9R</text>
-<text x="250.0" y="392.5" font-size="13" fill="#212121" text-anchor="end" font-weight="bold">H+</text>
-<text x="40.0" y="427.0" font-size="14" fill="#b71c1c" text-anchor="start">Seen into the header on the print head,</text>
-<text x="40.0" y="446.0" font-size="14" fill="#b71c1c" text-anchor="start">key notch on the left.</text>
-<text x="40.0" y="465.0" font-size="14" fill="#b71c1c" text-anchor="start"></text>
-<text x="40.0" y="484.0" font-size="14" fill="#b71c1c" text-anchor="start">Check the orientation before crimping,</text>
-<text x="40.0" y="503.0" font-size="14" fill="#b71c1c" text-anchor="start">print head unplugged:</text>
-<text x="40.0" y="522.0" font-size="14" fill="#b71c1c" text-anchor="start">8L beeps with 7L and 7R, not with 9L.</text>
-<text x="40.0" y="541.0" font-size="14" fill="#b71c1c" text-anchor="start">8R beeps with 9L and 9R, not with 7R.</text>
-<text x="40.0" y="560.0" font-size="14" fill="#b71c1c" text-anchor="start">7L to 9L: about 10 ohm (heater).</text>
-<text x="40.0" y="579.0" font-size="14" fill="#b71c1c" text-anchor="start">1R to 4L: about 100k (thermistor).</text>
-<text x="40.0" y="598.0" font-size="14" fill="#b71c1c" text-anchor="start">If this does not match, stop: left and</text>
-<text x="40.0" y="617.0" font-size="14" fill="#b71c1c" text-anchor="start">right or top and bottom are swapped.</text>
-<rect x="990.0" y="118.0" width="300.0" height="70.0" rx="5" fill="#f5f5f5" stroke="#424242" stroke-width="1.5"/>
-<text x="1000.0" y="135.0" font-size="15" fill="#212121" text-anchor="start" font-weight="bold">HE0</text>
-<text x="1282.0" y="135.0" font-size="12" fill="#555" text-anchor="end">screw terminal</text>
-<text x="1016.0" y="156.0" font-size="14" fill="#212121" text-anchor="start" font-weight="bold">VBB</text>
-<polyline points="620.0,151.0 1000.0,151.0" fill="none" stroke="#d32f2f" stroke-width="6" stroke-linejoin="round"/>
-<circle cx="1003.0" cy="151.0" r="6" fill="#d32f2f" stroke="none" stroke-width="1.5"/>
-<circle cx="617.0" cy="151.0" r="6" fill="#d32f2f" stroke="none" stroke-width="1.5"/>
-<text x="600.0" y="156.0" font-size="14" fill="#212121" text-anchor="end" font-weight="bold">8R + 9L + 9R  H+</text>
-<text x="400.0" y="156.0" font-size="13" fill="#757575" text-anchor="start">PRINT HEAD</text>
-<rect x="767.8" y="142.0" width="114.4" height="18.0" rx="0" fill="#ffffff" stroke="none" stroke-width="1.5"/>
-<text x="825.0" y="155.0" font-size="12" fill="#555" text-anchor="middle">3x 28 AWG ribbon</text>
-<rect x="362.0" y="144.0" width="14.0" height="14.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
-<text x="1016.0" y="179.5" font-size="14" fill="#212121" text-anchor="start" font-weight="bold">PC5</text>
-<polyline points="620.0,174.5 1000.0,174.5" fill="none" stroke="#212121" stroke-width="6" stroke-linejoin="round"/>
-<circle cx="1003.0" cy="174.5" r="6" fill="#212121" stroke="none" stroke-width="1.5"/>
-<circle cx="617.0" cy="174.5" r="6" fill="#212121" stroke="none" stroke-width="1.5"/>
-<text x="600.0" y="179.5" font-size="14" fill="#212121" text-anchor="end" font-weight="bold">7L + 7R + 8L  H-</text>
-<text x="400.0" y="179.5" font-size="13" fill="#757575" text-anchor="start">PRINT HEAD</text>
-<rect x="767.8" y="165.5" width="114.4" height="18.0" rx="0" fill="#ffffff" stroke="none" stroke-width="1.5"/>
-<text x="825.0" y="178.5" font-size="12" fill="#555" text-anchor="middle">3x 28 AWG ribbon</text>
-<rect x="362.0" y="167.5" width="14.0" height="14.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
-<rect x="990.0" y="197.0" width="300.0" height="70.0" rx="5" fill="#f5f5f5" stroke="#424242" stroke-width="1.5"/>
-<text x="1000.0" y="214.0" font-size="15" fill="#212121" text-anchor="start" font-weight="bold">FAN0</text>
-<text x="1282.0" y="214.0" font-size="12" fill="#555" text-anchor="end">XH 2.54, VFAN0 jumper on VBB (24V)</text>
-<text x="1016.0" y="235.0" font-size="14" fill="#212121" text-anchor="start" font-weight="bold">+ VFAN0</text>
-<polyline points="620.0,230.0 1000.0,230.0" fill="none" stroke="#d32f2f" stroke-width="4" stroke-linejoin="round"/>
-<circle cx="1003.0" cy="230.0" r="6" fill="#d32f2f" stroke="none" stroke-width="1.5"/>
-<circle cx="617.0" cy="230.0" r="6" fill="#d32f2f" stroke="none" stroke-width="1.5"/>
-<text x="600.0" y="235.0" font-size="14" fill="#212121" text-anchor="end" font-weight="bold">6R  24V</text>
-<text x="400.0" y="235.0" font-size="13" fill="#757575" text-anchor="start">PRINT HEAD</text>
-<rect x="777.4" y="221.0" width="95.2" height="18.0" rx="0" fill="#ffffff" stroke="none" stroke-width="1.5"/>
-<text x="825.0" y="234.0" font-size="12" fill="#555" text-anchor="middle">28 AWG ribbon</text>
-<rect x="362.0" y="223.0" width="14.0" height="14.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
-<text x="1016.0" y="258.5" font-size="14" fill="#212121" text-anchor="start" font-weight="bold">- PA4</text>
-<polyline points="620.0,253.5 1000.0,253.5" fill="none" stroke="#00838f" stroke-width="4" stroke-linejoin="round"/>
-<circle cx="1003.0" cy="253.5" r="6" fill="#00838f" stroke="none" stroke-width="1.5"/>
-<circle cx="617.0" cy="253.5" r="6" fill="#00838f" stroke="none" stroke-width="1.5"/>
-<text x="600.0" y="258.5" font-size="14" fill="#212121" text-anchor="end" font-weight="bold">6L  F0</text>
-<text x="400.0" y="258.5" font-size="13" fill="#757575" text-anchor="start">PRINT HEAD</text>
-<rect x="777.4" y="244.5" width="95.2" height="18.0" rx="0" fill="#ffffff" stroke="none" stroke-width="1.5"/>
-<text x="825.0" y="257.5" font-size="12" fill="#555" text-anchor="middle">28 AWG ribbon</text>
-<rect x="362.0" y="246.5" width="14.0" height="14.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
-<rect x="1306.0" y="211.0" width="38.0" height="26.0" rx="0" fill="#d32f2f" stroke="#616161" stroke-width="1.5"/>
-<text x="1325.0" y="229.0" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold">+</text>
-<rect x="1344.0" y="211.0" width="38.0" height="26.0" rx="0" fill="#00838f" stroke="#616161" stroke-width="1.5"/>
-<text x="1363.0" y="229.0" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold">-</text>
-<polyline points="1302.0,206.0 1302.0,241.0 1386.0,241.0 1386.0,206.0" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
-<polyline points="1301.0,206.0 1309.0,206.0" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
-<polyline points="1319.0,206.0 1369.0,206.0" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
-<polyline points="1379.0,206.0 1387.0,206.0" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
-<rect x="990.0" y="276.0" width="300.0" height="70.0" rx="5" fill="#f5f5f5" stroke="#424242" stroke-width="1.5"/>
-<text x="1000.0" y="293.0" font-size="15" fill="#212121" text-anchor="start" font-weight="bold">FAN1</text>
-<text x="1282.0" y="293.0" font-size="12" fill="#555" text-anchor="end">XH 2.54, VFAN1 jumper on VBB (24V)</text>
-<text x="1016.0" y="314.0" font-size="14" fill="#9e9e9e" text-anchor="start">+ VFAN1</text>
-<text x="1282.0" y="314.0" font-size="12" fill="#9e9e9e" text-anchor="end">leave empty</text>
-<text x="1016.0" y="337.5" font-size="14" fill="#212121" text-anchor="start" font-weight="bold">- PA3</text>
-<polyline points="620.0,332.5 1000.0,332.5" fill="none" stroke="#c2185b" stroke-width="4" stroke-linejoin="round"/>
-<circle cx="1003.0" cy="332.5" r="6" fill="#c2185b" stroke="none" stroke-width="1.5"/>
-<circle cx="617.0" cy="332.5" r="6" fill="#c2185b" stroke="none" stroke-width="1.5"/>
-<text x="600.0" y="337.5" font-size="14" fill="#212121" text-anchor="end" font-weight="bold">5R  F1</text>
-<text x="400.0" y="337.5" font-size="13" fill="#757575" text-anchor="start">PRINT HEAD</text>
-<rect x="777.4" y="323.5" width="95.2" height="18.0" rx="0" fill="#ffffff" stroke="none" stroke-width="1.5"/>
-<text x="825.0" y="336.5" font-size="12" fill="#555" text-anchor="middle">28 AWG ribbon</text>
-<rect x="362.0" y="325.5" width="14.0" height="14.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
-<rect x="1306.0" y="290.0" width="38.0" height="26.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
-<text x="1325.0" y="308.0" font-size="12" fill="#757575" text-anchor="middle">+</text>
-<rect x="1344.0" y="290.0" width="38.0" height="26.0" rx="0" fill="#c2185b" stroke="#616161" stroke-width="1.5"/>
-<text x="1363.0" y="308.0" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold">-</text>
-<polyline points="1302.0,285.0 1302.0,320.0 1386.0,320.0 1386.0,285.0" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
-<polyline points="1301.0,285.0 1309.0,285.0" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
-<polyline points="1319.0,285.0 1369.0,285.0" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
-<polyline points="1379.0,285.0 1387.0,285.0" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
-<rect x="990.0" y="355.0" width="300.0" height="70.0" rx="5" fill="#f5f5f5" stroke="#424242" stroke-width="1.5"/>
-<text x="1000.0" y="372.0" font-size="15" fill="#212121" text-anchor="start" font-weight="bold">TH0</text>
-<text x="1282.0" y="372.0" font-size="12" fill="#555" text-anchor="end">XH 2.54, no PT1000 jumper</text>
-<text x="1016.0" y="393.0" font-size="14" fill="#212121" text-anchor="start" font-weight="bold">GND</text>
-<polyline points="620.0,388.0 1000.0,388.0" fill="none" stroke="#212121" stroke-width="4" stroke-linejoin="round"/>
-<circle cx="1003.0" cy="388.0" r="6" fill="#212121" stroke="none" stroke-width="1.5"/>
-<circle cx="617.0" cy="388.0" r="6" fill="#212121" stroke="none" stroke-width="1.5"/>
-<text x="600.0" y="393.0" font-size="14" fill="#212121" text-anchor="end" font-weight="bold">4L  GND</text>
-<text x="400.0" y="393.0" font-size="13" fill="#757575" text-anchor="start">PRINT HEAD</text>
-<rect x="751.8" y="379.0" width="146.4" height="18.0" rx="0" fill="#ffffff" stroke="none" stroke-width="1.5"/>
-<text x="825.0" y="392.0" font-size="12" fill="#555" text-anchor="middle">28 AWG ribbon, splice</text>
-<rect x="362.0" y="381.0" width="14.0" height="14.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
-<text x="1016.0" y="416.5" font-size="14" fill="#212121" text-anchor="start" font-weight="bold">PA1</text>
-<polyline points="620.0,411.5 1000.0,411.5" fill="none" stroke="#6d4c41" stroke-width="4" stroke-linejoin="round"/>
-<circle cx="1003.0" cy="411.5" r="6" fill="#6d4c41" stroke="none" stroke-width="1.5"/>
-<circle cx="617.0" cy="411.5" r="6" fill="#6d4c41" stroke="none" stroke-width="1.5"/>
-<text x="600.0" y="416.5" font-size="14" fill="#212121" text-anchor="end" font-weight="bold">1R  T0</text>
-<text x="400.0" y="416.5" font-size="13" fill="#757575" text-anchor="start">PRINT HEAD</text>
-<rect x="777.4" y="402.5" width="95.2" height="18.0" rx="0" fill="#ffffff" stroke="none" stroke-width="1.5"/>
-<text x="825.0" y="415.5" font-size="12" fill="#555" text-anchor="middle">28 AWG ribbon</text>
-<rect x="362.0" y="404.5" width="14.0" height="14.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
-<rect x="1306.0" y="369.0" width="38.0" height="26.0" rx="0" fill="#212121" stroke="#616161" stroke-width="1.5"/>
-<text x="1325.0" y="387.0" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold">GND</text>
-<rect x="1344.0" y="369.0" width="38.0" height="26.0" rx="0" fill="#6d4c41" stroke="#616161" stroke-width="1.5"/>
-<text x="1363.0" y="387.0" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold">PA1</text>
-<polyline points="1302.0,364.0 1302.0,399.0 1386.0,399.0 1386.0,364.0" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
-<polyline points="1301.0,364.0 1309.0,364.0" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
-<polyline points="1319.0,364.0 1369.0,364.0" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
-<polyline points="1379.0,364.0 1387.0,364.0" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
-<rect x="990.0" y="434.0" width="300.0" height="164.0" rx="5" fill="#f5f5f5" stroke="#424242" stroke-width="1.5"/>
-<text x="1000.0" y="451.0" font-size="15" fill="#212121" text-anchor="start" font-weight="bold">EXP1</text>
-<text x="1282.0" y="451.0" font-size="12" fill="#555" text-anchor="end">2x5 header</text>
-<text x="1016.0" y="472.0" font-size="14" fill="#212121" text-anchor="start" font-weight="bold">3 PB3</text>
-<polyline points="620.0,467.0 1000.0,467.0" fill="none" stroke="#c9a400" stroke-width="4" stroke-linejoin="round"/>
-<circle cx="1003.0" cy="467.0" r="6" fill="#c9a400" stroke="none" stroke-width="1.5"/>
-<circle cx="617.0" cy="467.0" r="6" fill="#c9a400" stroke="none" stroke-width="1.5"/>
-<text x="600.0" y="472.0" font-size="14" fill="#212121" text-anchor="end" font-weight="bold">2L  SCLK</text>
-<text x="400.0" y="472.0" font-size="13" fill="#757575" text-anchor="start">PRINT HEAD</text>
-<rect x="777.4" y="458.0" width="95.2" height="18.0" rx="0" fill="#ffffff" stroke="none" stroke-width="1.5"/>
-<text x="825.0" y="471.0" font-size="12" fill="#555" text-anchor="middle">28 AWG ribbon</text>
-<rect x="362.0" y="460.0" width="14.0" height="14.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
-<text x="1016.0" y="495.5" font-size="14" fill="#212121" text-anchor="start" font-weight="bold">5 PB5</text>
-<polyline points="620.0,490.5 1000.0,490.5" fill="none" stroke="#1565c0" stroke-width="4" stroke-linejoin="round"/>
-<circle cx="1003.0" cy="490.5" r="6" fill="#1565c0" stroke="none" stroke-width="1.5"/>
-<circle cx="617.0" cy="490.5" r="6" fill="#1565c0" stroke="none" stroke-width="1.5"/>
-<text x="600.0" y="495.5" font-size="14" fill="#212121" text-anchor="end" font-weight="bold">3L  MOSI</text>
-<text x="400.0" y="495.5" font-size="13" fill="#757575" text-anchor="start">PRINT HEAD</text>
-<rect x="777.4" y="481.5" width="95.2" height="18.0" rx="0" fill="#ffffff" stroke="none" stroke-width="1.5"/>
-<text x="825.0" y="494.5" font-size="12" fill="#555" text-anchor="middle">28 AWG ribbon</text>
-<rect x="362.0" y="483.5" width="14.0" height="14.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
-<text x="1016.0" y="519.0" font-size="14" fill="#212121" text-anchor="start" font-weight="bold">6 PB4</text>
-<polyline points="620.0,514.0 1000.0,514.0" fill="none" stroke="#2e7d32" stroke-width="4" stroke-linejoin="round"/>
-<circle cx="1003.0" cy="514.0" r="6" fill="#2e7d32" stroke="none" stroke-width="1.5"/>
-<circle cx="617.0" cy="514.0" r="6" fill="#2e7d32" stroke="none" stroke-width="1.5"/>
-<text x="600.0" y="519.0" font-size="14" fill="#212121" text-anchor="end" font-weight="bold">1L  MISO</text>
-<text x="400.0" y="519.0" font-size="13" fill="#757575" text-anchor="start">PRINT HEAD</text>
-<rect x="777.4" y="505.0" width="95.2" height="18.0" rx="0" fill="#ffffff" stroke="none" stroke-width="1.5"/>
-<text x="825.0" y="518.0" font-size="12" fill="#555" text-anchor="middle">28 AWG ribbon</text>
-<rect x="362.0" y="507.0" width="14.0" height="14.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
-<text x="1016.0" y="542.5" font-size="14" fill="#212121" text-anchor="start" font-weight="bold">8 PB6</text>
-<polyline points="620.0,537.5 1000.0,537.5" fill="none" stroke="#7b1fa2" stroke-width="4" stroke-linejoin="round"/>
-<circle cx="1003.0" cy="537.5" r="6" fill="#7b1fa2" stroke="none" stroke-width="1.5"/>
-<circle cx="617.0" cy="537.5" r="6" fill="#7b1fa2" stroke="none" stroke-width="1.5"/>
-<text x="600.0" y="542.5" font-size="14" fill="#212121" text-anchor="end" font-weight="bold">3R  CS</text>
-<text x="400.0" y="542.5" font-size="13" fill="#757575" text-anchor="start">PRINT HEAD</text>
-<rect x="777.4" y="528.5" width="95.2" height="18.0" rx="0" fill="#ffffff" stroke="none" stroke-width="1.5"/>
-<text x="825.0" y="541.5" font-size="12" fill="#555" text-anchor="middle">28 AWG ribbon</text>
-<rect x="362.0" y="530.5" width="14.0" height="14.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
-<text x="1016.0" y="566.0" font-size="14" fill="#212121" text-anchor="start" font-weight="bold">9 GND</text>
-<polyline points="620.0,561.0 1000.0,561.0" fill="none" stroke="#212121" stroke-width="4" stroke-linejoin="round"/>
-<circle cx="1003.0" cy="561.0" r="6" fill="#212121" stroke="none" stroke-width="1.5"/>
-<circle cx="617.0" cy="561.0" r="6" fill="#212121" stroke="none" stroke-width="1.5"/>
-<text x="600.0" y="566.0" font-size="14" fill="#212121" text-anchor="end" font-weight="bold">4L  GND</text>
-<text x="400.0" y="566.0" font-size="13" fill="#757575" text-anchor="start">PRINT HEAD</text>
-<rect x="751.8" y="552.0" width="146.4" height="18.0" rx="0" fill="#ffffff" stroke="none" stroke-width="1.5"/>
-<text x="825.0" y="565.0" font-size="12" fill="#555" text-anchor="middle">28 AWG ribbon, splice</text>
-<rect x="362.0" y="554.0" width="14.0" height="14.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
-<text x="1016.0" y="589.5" font-size="14" fill="#212121" text-anchor="start" font-weight="bold">10 5V</text>
-<polyline points="620.0,584.5 1000.0,584.5" fill="none" stroke="#ef6c00" stroke-width="4" stroke-linejoin="round"/>
-<circle cx="1003.0" cy="584.5" r="6" fill="#ef6c00" stroke="none" stroke-width="1.5"/>
-<circle cx="617.0" cy="584.5" r="6" fill="#ef6c00" stroke="none" stroke-width="1.5"/>
-<text x="600.0" y="589.5" font-size="14" fill="#212121" text-anchor="end" font-weight="bold">4R  5V</text>
-<text x="400.0" y="589.5" font-size="13" fill="#757575" text-anchor="start">PRINT HEAD</text>
-<rect x="777.4" y="575.5" width="95.2" height="18.0" rx="0" fill="#ffffff" stroke="none" stroke-width="1.5"/>
-<text x="825.0" y="588.5" font-size="12" fill="#555" text-anchor="middle">28 AWG ribbon</text>
-<rect x="362.0" y="577.5" width="14.0" height="14.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
-<polyline points="1303.0,435.0 1356.0,435.0" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
-<polyline points="1387.0,435.0 1440.0,435.0" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
-<rect x="1304.0" y="440.0" width="27.0" height="24.0" rx="0" fill="#212121" stroke="#616161" stroke-width="1.5"/>
-<text x="1317.5" y="456.0" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold">9</text>
-<rect x="1331.0" y="440.0" width="27.0" height="24.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
-<text x="1344.5" y="456.0" font-size="12" fill="#9e9e9e" text-anchor="middle">7</text>
-<rect x="1358.0" y="440.0" width="27.0" height="24.0" rx="0" fill="#1565c0" stroke="#616161" stroke-width="1.5"/>
-<text x="1371.5" y="456.0" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold">5</text>
-<rect x="1385.0" y="440.0" width="27.0" height="24.0" rx="0" fill="#c9a400" stroke="#616161" stroke-width="1.5"/>
-<text x="1398.5" y="456.0" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold">3</text>
-<rect x="1412.0" y="440.0" width="27.0" height="24.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
-<text x="1425.5" y="456.0" font-size="12" fill="#9e9e9e" text-anchor="middle">1</text>
-<rect x="1304.0" y="464.0" width="27.0" height="24.0" rx="0" fill="#ef6c00" stroke="#616161" stroke-width="1.5"/>
-<text x="1317.5" y="480.0" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold">10</text>
-<rect x="1331.0" y="464.0" width="27.0" height="24.0" rx="0" fill="#7b1fa2" stroke="#616161" stroke-width="1.5"/>
-<text x="1344.5" y="480.0" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold">8</text>
-<rect x="1358.0" y="464.0" width="27.0" height="24.0" rx="0" fill="#2e7d32" stroke="#616161" stroke-width="1.5"/>
-<text x="1371.5" y="480.0" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold">6</text>
-<rect x="1385.0" y="464.0" width="27.0" height="24.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
-<text x="1398.5" y="480.0" font-size="12" fill="#9e9e9e" text-anchor="middle">4</text>
-<rect x="1412.0" y="464.0" width="27.0" height="24.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
-<text x="1425.5" y="480.0" font-size="12" fill="#9e9e9e" text-anchor="middle">2</text>
-<rect x="990.0" y="607.0" width="300.0" height="46.5" rx="5" fill="#f5f5f5" stroke="#424242" stroke-width="1.5"/>
-<text x="1000.0" y="624.0" font-size="15" fill="#212121" text-anchor="start" font-weight="bold">EXP2</text>
-<text x="1282.0" y="624.0" font-size="12" fill="#555" text-anchor="end">2x5 header, LEVEL 5V max</text>
-<text x="1016.0" y="645.0" font-size="14" fill="#212121" text-anchor="start" font-weight="bold">7 PC12</text>
-<polyline points="620.0,640.0 1000.0,640.0" fill="none" stroke="#00838f" stroke-width="4" stroke-linejoin="round"/>
-<circle cx="1003.0" cy="640.0" r="6" fill="#00838f" stroke="none" stroke-width="1.5"/>
-<circle cx="617.0" cy="640.0" r="6" fill="#00838f" stroke="none" stroke-width="1.5"/>
-<text x="600.0" y="645.0" font-size="14" fill="#212121" text-anchor="end" font-weight="bold">2R  LEVEL</text>
-<text x="400.0" y="645.0" font-size="13" fill="#757575" text-anchor="start">PRINT HEAD</text>
-<rect x="777.4" y="631.0" width="95.2" height="18.0" rx="0" fill="#ffffff" stroke="none" stroke-width="1.5"/>
-<text x="825.0" y="644.0" font-size="12" fill="#555" text-anchor="middle">28 AWG ribbon</text>
-<rect x="362.0" y="633.0" width="14.0" height="14.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
-<polyline points="1303.0,608.0 1356.0,608.0" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
-<polyline points="1387.0,608.0 1440.0,608.0" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
-<rect x="1304.0" y="613.0" width="27.0" height="24.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
-<text x="1317.5" y="629.0" font-size="12" fill="#9e9e9e" text-anchor="middle">9</text>
-<rect x="1331.0" y="613.0" width="27.0" height="24.0" rx="0" fill="#00838f" stroke="#616161" stroke-width="1.5"/>
-<text x="1344.5" y="629.0" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold">7</text>
-<rect x="1358.0" y="613.0" width="27.0" height="24.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
-<text x="1371.5" y="629.0" font-size="12" fill="#9e9e9e" text-anchor="middle">5</text>
-<rect x="1385.0" y="613.0" width="27.0" height="24.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
-<text x="1398.5" y="629.0" font-size="12" fill="#9e9e9e" text-anchor="middle">3</text>
-<rect x="1412.0" y="613.0" width="27.0" height="24.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
-<text x="1425.5" y="629.0" font-size="12" fill="#9e9e9e" text-anchor="middle">1</text>
-<rect x="1304.0" y="637.0" width="27.0" height="24.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
-<text x="1317.5" y="653.0" font-size="12" fill="#9e9e9e" text-anchor="middle">10</text>
-<rect x="1331.0" y="637.0" width="27.0" height="24.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
-<text x="1344.5" y="653.0" font-size="12" fill="#9e9e9e" text-anchor="middle">8</text>
-<rect x="1358.0" y="637.0" width="27.0" height="24.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
-<text x="1371.5" y="653.0" font-size="12" fill="#9e9e9e" text-anchor="middle">6</text>
-<rect x="1385.0" y="637.0" width="27.0" height="24.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
-<text x="1398.5" y="653.0" font-size="12" fill="#9e9e9e" text-anchor="middle">4</text>
-<rect x="1412.0" y="637.0" width="27.0" height="24.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
-<text x="1425.5" y="653.0" font-size="12" fill="#9e9e9e" text-anchor="middle">2</text>
-<rect x="990.0" y="662.5" width="300.0" height="46.5" rx="5" fill="#f5f5f5" stroke="#424242" stroke-width="1.5"/>
-<text x="1000.0" y="679.5" font-size="15" fill="#212121" text-anchor="start" font-weight="bold">PSU EARTH</text>
-<text x="1282.0" y="679.5" font-size="12" fill="#555" text-anchor="end">ring terminal, not GND</text>
-<text x="1016.0" y="700.5" font-size="14" fill="#212121" text-anchor="start" font-weight="bold">PE</text>
-<polyline points="620.0,695.5 1000.0,695.5" fill="none" stroke="#2e7d32" stroke-width="4" stroke-linejoin="round"/>
-<circle cx="1003.0" cy="695.5" r="6" fill="#2e7d32" stroke="none" stroke-width="1.5"/>
-<circle cx="617.0" cy="695.5" r="6" fill="#2e7d32" stroke="none" stroke-width="1.5"/>
-<text x="600.0" y="700.5" font-size="14" fill="#212121" text-anchor="end" font-weight="bold">5L  CH-GND</text>
-<text x="400.0" y="700.5" font-size="13" fill="#757575" text-anchor="start">PRINT HEAD</text>
-<rect x="777.4" y="686.5" width="95.2" height="18.0" rx="0" fill="#ffffff" stroke="none" stroke-width="1.5"/>
-<text x="825.0" y="699.5" font-size="12" fill="#555" text-anchor="middle">28 AWG ribbon</text>
-<rect x="362.0" y="688.5" width="14.0" height="14.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
+<text x="40.0" y="108.0" font-size="16" fill="#b71c1c" text-anchor="start" font-weight="bold">PH and XH plugs: wires towards you, ribs (black tabs) on the left. Hole 1 is then at the top, as in the drawing.</text>
+<text x="40.0" y="150.0" font-size="19" fill="#212121" text-anchor="start" font-weight="bold">PRINT HEAD</text>
+<text x="40.0" y="168.0" font-size="13" fill="#555" text-anchor="start">2x9 IDC 2.54</text>
+<rect x="31.0" y="272.5" width="9.0" height="54.0" rx="0" fill="#212121" stroke="none" stroke-width="1.5"/>
+<rect x="40.0" y="178.0" width="108.0" height="27.0" rx="0" fill="#ffffff" stroke="#616161" stroke-width="1.5"/>
+<rect x="43.0" y="182.0" width="7.0" height="19.0" rx="0" fill="#2e7d32" stroke="none" stroke-width="1.5"/>
+<text x="55.0" y="196.5" font-size="12" fill="#757575" text-anchor="start">1L</text>
+<text x="142.0" y="196.5" font-size="13" fill="#212121" text-anchor="end" font-weight="bold">MISO</text>
+<rect x="148.0" y="178.0" width="108.0" height="27.0" rx="0" fill="#ffffff" stroke="#616161" stroke-width="1.5"/>
+<rect x="151.0" y="182.0" width="7.0" height="19.0" rx="0" fill="#6d4c41" stroke="none" stroke-width="1.5"/>
+<text x="163.0" y="196.5" font-size="12" fill="#757575" text-anchor="start">1R</text>
+<text x="250.0" y="196.5" font-size="13" fill="#212121" text-anchor="end" font-weight="bold">T0</text>
+<rect x="40.0" y="205.0" width="108.0" height="27.0" rx="0" fill="#ffffff" stroke="#616161" stroke-width="1.5"/>
+<rect x="43.0" y="209.0" width="7.0" height="19.0" rx="0" fill="#c9a400" stroke="none" stroke-width="1.5"/>
+<text x="55.0" y="223.5" font-size="12" fill="#757575" text-anchor="start">2L</text>
+<text x="142.0" y="223.5" font-size="13" fill="#212121" text-anchor="end" font-weight="bold">SCLK</text>
+<rect x="148.0" y="205.0" width="108.0" height="27.0" rx="0" fill="#ffffff" stroke="#616161" stroke-width="1.5"/>
+<rect x="151.0" y="209.0" width="7.0" height="19.0" rx="0" fill="#00838f" stroke="none" stroke-width="1.5"/>
+<text x="163.0" y="223.5" font-size="12" fill="#757575" text-anchor="start">2R</text>
+<text x="250.0" y="223.5" font-size="13" fill="#212121" text-anchor="end" font-weight="bold">LEVEL</text>
+<rect x="40.0" y="232.0" width="108.0" height="27.0" rx="0" fill="#ffffff" stroke="#616161" stroke-width="1.5"/>
+<rect x="43.0" y="236.0" width="7.0" height="19.0" rx="0" fill="#1565c0" stroke="none" stroke-width="1.5"/>
+<text x="55.0" y="250.5" font-size="12" fill="#757575" text-anchor="start">3L</text>
+<text x="142.0" y="250.5" font-size="13" fill="#212121" text-anchor="end" font-weight="bold">MOSI</text>
+<rect x="148.0" y="232.0" width="108.0" height="27.0" rx="0" fill="#ffffff" stroke="#616161" stroke-width="1.5"/>
+<rect x="151.0" y="236.0" width="7.0" height="19.0" rx="0" fill="#7b1fa2" stroke="none" stroke-width="1.5"/>
+<text x="163.0" y="250.5" font-size="12" fill="#757575" text-anchor="start">3R</text>
+<text x="250.0" y="250.5" font-size="13" fill="#212121" text-anchor="end" font-weight="bold">CS</text>
+<rect x="40.0" y="259.0" width="108.0" height="27.0" rx="0" fill="#ffffff" stroke="#616161" stroke-width="1.5"/>
+<rect x="43.0" y="263.0" width="7.0" height="19.0" rx="0" fill="#212121" stroke="none" stroke-width="1.5"/>
+<text x="55.0" y="277.5" font-size="12" fill="#757575" text-anchor="start">4L</text>
+<text x="142.0" y="277.5" font-size="13" fill="#212121" text-anchor="end" font-weight="bold">GND</text>
+<rect x="148.0" y="259.0" width="108.0" height="27.0" rx="0" fill="#ffffff" stroke="#616161" stroke-width="1.5"/>
+<rect x="151.0" y="263.0" width="7.0" height="19.0" rx="0" fill="#ef6c00" stroke="none" stroke-width="1.5"/>
+<text x="163.0" y="277.5" font-size="12" fill="#757575" text-anchor="start">4R</text>
+<text x="250.0" y="277.5" font-size="13" fill="#212121" text-anchor="end" font-weight="bold">5V</text>
+<rect x="40.0" y="286.0" width="108.0" height="27.0" rx="0" fill="#ffffff" stroke="#616161" stroke-width="1.5"/>
+<rect x="43.0" y="290.0" width="7.0" height="19.0" rx="0" fill="#2e7d32" stroke="none" stroke-width="1.5"/>
+<text x="55.0" y="304.5" font-size="12" fill="#757575" text-anchor="start">5L</text>
+<text x="142.0" y="304.5" font-size="13" fill="#212121" text-anchor="end" font-weight="bold">CH-GND</text>
+<rect x="148.0" y="286.0" width="108.0" height="27.0" rx="0" fill="#ffffff" stroke="#616161" stroke-width="1.5"/>
+<rect x="151.0" y="290.0" width="7.0" height="19.0" rx="0" fill="#c2185b" stroke="none" stroke-width="1.5"/>
+<text x="163.0" y="304.5" font-size="12" fill="#757575" text-anchor="start">5R</text>
+<text x="250.0" y="304.5" font-size="13" fill="#212121" text-anchor="end" font-weight="bold">F1</text>
+<rect x="40.0" y="313.0" width="108.0" height="27.0" rx="0" fill="#ffffff" stroke="#616161" stroke-width="1.5"/>
+<rect x="43.0" y="317.0" width="7.0" height="19.0" rx="0" fill="#00838f" stroke="none" stroke-width="1.5"/>
+<text x="55.0" y="331.5" font-size="12" fill="#757575" text-anchor="start">6L</text>
+<text x="142.0" y="331.5" font-size="13" fill="#212121" text-anchor="end" font-weight="bold">F0</text>
+<rect x="148.0" y="313.0" width="108.0" height="27.0" rx="0" fill="#ffffff" stroke="#616161" stroke-width="1.5"/>
+<rect x="151.0" y="317.0" width="7.0" height="19.0" rx="0" fill="#d32f2f" stroke="none" stroke-width="1.5"/>
+<text x="163.0" y="331.5" font-size="12" fill="#757575" text-anchor="start">6R</text>
+<text x="250.0" y="331.5" font-size="13" fill="#212121" text-anchor="end" font-weight="bold">24V</text>
+<rect x="40.0" y="340.0" width="108.0" height="27.0" rx="0" fill="#ffffff" stroke="#616161" stroke-width="1.5"/>
+<rect x="43.0" y="344.0" width="7.0" height="19.0" rx="0" fill="#212121" stroke="none" stroke-width="1.5"/>
+<text x="55.0" y="358.5" font-size="12" fill="#757575" text-anchor="start">7L</text>
+<text x="142.0" y="358.5" font-size="13" fill="#212121" text-anchor="end" font-weight="bold">H-</text>
+<rect x="148.0" y="340.0" width="108.0" height="27.0" rx="0" fill="#ffffff" stroke="#616161" stroke-width="1.5"/>
+<rect x="151.0" y="344.0" width="7.0" height="19.0" rx="0" fill="#212121" stroke="none" stroke-width="1.5"/>
+<text x="163.0" y="358.5" font-size="12" fill="#757575" text-anchor="start">7R</text>
+<text x="250.0" y="358.5" font-size="13" fill="#212121" text-anchor="end" font-weight="bold">H-</text>
+<rect x="40.0" y="367.0" width="108.0" height="27.0" rx="0" fill="#ffffff" stroke="#616161" stroke-width="1.5"/>
+<rect x="43.0" y="371.0" width="7.0" height="19.0" rx="0" fill="#212121" stroke="none" stroke-width="1.5"/>
+<text x="55.0" y="385.5" font-size="12" fill="#757575" text-anchor="start">8L</text>
+<text x="142.0" y="385.5" font-size="13" fill="#212121" text-anchor="end" font-weight="bold">H-</text>
+<rect x="148.0" y="367.0" width="108.0" height="27.0" rx="0" fill="#ffffff" stroke="#616161" stroke-width="1.5"/>
+<rect x="151.0" y="371.0" width="7.0" height="19.0" rx="0" fill="#d32f2f" stroke="none" stroke-width="1.5"/>
+<text x="163.0" y="385.5" font-size="12" fill="#757575" text-anchor="start">8R</text>
+<text x="250.0" y="385.5" font-size="13" fill="#212121" text-anchor="end" font-weight="bold">H+</text>
+<rect x="40.0" y="394.0" width="108.0" height="27.0" rx="0" fill="#ffffff" stroke="#616161" stroke-width="1.5"/>
+<rect x="43.0" y="398.0" width="7.0" height="19.0" rx="0" fill="#d32f2f" stroke="none" stroke-width="1.5"/>
+<text x="55.0" y="412.5" font-size="12" fill="#757575" text-anchor="start">9L</text>
+<text x="142.0" y="412.5" font-size="13" fill="#212121" text-anchor="end" font-weight="bold">H+</text>
+<rect x="148.0" y="394.0" width="108.0" height="27.0" rx="0" fill="#ffffff" stroke="#616161" stroke-width="1.5"/>
+<rect x="151.0" y="398.0" width="7.0" height="19.0" rx="0" fill="#d32f2f" stroke="none" stroke-width="1.5"/>
+<text x="163.0" y="412.5" font-size="12" fill="#757575" text-anchor="start">9R</text>
+<text x="250.0" y="412.5" font-size="13" fill="#212121" text-anchor="end" font-weight="bold">H+</text>
+<text x="40.0" y="447.0" font-size="14" fill="#b71c1c" text-anchor="start">Seen into the header on the print head,</text>
+<text x="40.0" y="466.0" font-size="14" fill="#b71c1c" text-anchor="start">key notch on the left.</text>
+<text x="40.0" y="485.0" font-size="14" fill="#b71c1c" text-anchor="start"></text>
+<text x="40.0" y="504.0" font-size="14" fill="#b71c1c" text-anchor="start">Check the orientation before crimping,</text>
+<text x="40.0" y="523.0" font-size="14" fill="#b71c1c" text-anchor="start">print head unplugged:</text>
+<text x="40.0" y="542.0" font-size="14" fill="#b71c1c" text-anchor="start">8L beeps with 7L and 7R, not with 9L.</text>
+<text x="40.0" y="561.0" font-size="14" fill="#b71c1c" text-anchor="start">8R beeps with 9L and 9R, not with 7R.</text>
+<text x="40.0" y="580.0" font-size="14" fill="#b71c1c" text-anchor="start">7L to 9L: about 10 ohm (heater).</text>
+<text x="40.0" y="599.0" font-size="14" fill="#b71c1c" text-anchor="start">1R to 4L: about 100k (thermistor).</text>
+<text x="40.0" y="618.0" font-size="14" fill="#b71c1c" text-anchor="start">If this does not match, stop: left and</text>
+<text x="40.0" y="637.0" font-size="14" fill="#b71c1c" text-anchor="start">right or top and bottom are swapped.</text>
+<rect x="1010.0" y="134.0" width="74.0" height="58.0" rx="3" fill="#fafafa" stroke="#212121" stroke-width="3"/>
+<rect x="1018.0" y="141.5" width="18.0" height="18.0" rx="0" fill="#d32f2f" stroke="#212121" stroke-width="1.5"/>
+<text x="1027.0" y="155.5" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">1</text>
+<text x="1060.0" y="155.5" font-size="13" fill="#212121" text-anchor="middle" font-weight="bold">+</text>
+<rect x="1018.0" y="166.5" width="18.0" height="18.0" rx="0" fill="#212121" stroke="#212121" stroke-width="1.5"/>
+<text x="1027.0" y="180.5" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">2</text>
+<text x="1060.0" y="180.5" font-size="13" fill="#212121" text-anchor="middle" font-weight="bold">-</text>
+<text x="1100.0" y="153.0" font-size="18" fill="#212121" text-anchor="start" font-weight="bold">HE0</text>
+<text x="1100.0" y="171.0" font-size="12" fill="#555" text-anchor="start">screw terminal</text>
+<polyline points="500.0,150.5 1018.0,150.5" fill="none" stroke="#d32f2f" stroke-width="6" stroke-linejoin="round"/>
+<rect x="702.8" y="141.5" width="114.4" height="18.0" rx="0" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="760.0" y="154.5" font-size="12" fill="#555" text-anchor="middle">3x 28 AWG ribbon</text>
+<rect x="560.0" y="143.5" width="14.0" height="14.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
+<text x="490.0" y="155.5" font-size="14" fill="#212121" text-anchor="end" font-weight="bold">8R + 9L + 9R  H+</text>
+<polyline points="500.0,175.5 1018.0,175.5" fill="none" stroke="#212121" stroke-width="6" stroke-linejoin="round"/>
+<rect x="702.8" y="166.5" width="114.4" height="18.0" rx="0" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="760.0" y="179.5" font-size="12" fill="#555" text-anchor="middle">3x 28 AWG ribbon</text>
+<rect x="560.0" y="168.5" width="14.0" height="14.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
+<text x="490.0" y="180.5" font-size="14" fill="#212121" text-anchor="end" font-weight="bold">7L + 7R + 8L  H-</text>
+<rect x="1010.0" y="201.0" width="74.0" height="58.0" rx="3" fill="#fafafa" stroke="#212121" stroke-width="3"/>
+<rect x="1001.0" y="213.0" width="9.0" height="10.0" rx="0" fill="#212121" stroke="none" stroke-width="1.5"/>
+<rect x="1001.0" y="237.0" width="9.0" height="10.0" rx="0" fill="#212121" stroke="none" stroke-width="1.5"/>
+<rect x="1018.0" y="208.5" width="18.0" height="18.0" rx="0" fill="#00838f" stroke="#212121" stroke-width="1.5"/>
+<text x="1027.0" y="222.5" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">1</text>
+<text x="1060.0" y="222.5" font-size="13" fill="#212121" text-anchor="middle" font-weight="bold">-</text>
+<rect x="1018.0" y="233.5" width="18.0" height="18.0" rx="0" fill="#d32f2f" stroke="#212121" stroke-width="1.5"/>
+<text x="1027.0" y="247.5" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">2</text>
+<text x="1060.0" y="247.5" font-size="13" fill="#212121" text-anchor="middle" font-weight="bold">+</text>
+<text x="1100.0" y="220.0" font-size="18" fill="#212121" text-anchor="start" font-weight="bold">FAN0</text>
+<text x="1100.0" y="238.0" font-size="12" fill="#555" text-anchor="start">XH 2.54, VFAN0 jumper on VBB (24V)</text>
+<polyline points="500.0,217.5 1018.0,217.5" fill="none" stroke="#00838f" stroke-width="4" stroke-linejoin="round"/>
+<rect x="712.4" y="208.5" width="95.2" height="18.0" rx="0" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="760.0" y="221.5" font-size="12" fill="#555" text-anchor="middle">28 AWG ribbon</text>
+<rect x="560.0" y="210.5" width="14.0" height="14.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
+<text x="490.0" y="222.5" font-size="14" fill="#212121" text-anchor="end" font-weight="bold">6L  F0</text>
+<polyline points="500.0,242.5 1018.0,242.5" fill="none" stroke="#d32f2f" stroke-width="4" stroke-linejoin="round"/>
+<rect x="712.4" y="233.5" width="95.2" height="18.0" rx="0" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="760.0" y="246.5" font-size="12" fill="#555" text-anchor="middle">28 AWG ribbon</text>
+<rect x="560.0" y="235.5" width="14.0" height="14.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
+<text x="490.0" y="247.5" font-size="14" fill="#212121" text-anchor="end" font-weight="bold">6R  24V</text>
+<rect x="1010.0" y="268.0" width="74.0" height="58.0" rx="3" fill="#fafafa" stroke="#212121" stroke-width="3"/>
+<rect x="1001.0" y="280.0" width="9.0" height="10.0" rx="0" fill="#212121" stroke="none" stroke-width="1.5"/>
+<rect x="1001.0" y="304.0" width="9.0" height="10.0" rx="0" fill="#212121" stroke="none" stroke-width="1.5"/>
+<rect x="1018.0" y="275.5" width="18.0" height="18.0" rx="0" fill="#c2185b" stroke="#212121" stroke-width="1.5"/>
+<text x="1027.0" y="289.5" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">1</text>
+<text x="1060.0" y="289.5" font-size="13" fill="#212121" text-anchor="middle" font-weight="bold">-</text>
+<rect x="1018.0" y="300.5" width="18.0" height="18.0" rx="0" fill="#fff" stroke="#bdbdbd" stroke-width="1.5"/>
+<text x="1027.0" y="314.5" font-size="13" fill="#9e9e9e" text-anchor="middle">2</text>
+<text x="1060.0" y="314.5" font-size="13" fill="#9e9e9e" text-anchor="middle">empty</text>
+<text x="1100.0" y="287.0" font-size="18" fill="#212121" text-anchor="start" font-weight="bold">FAN1</text>
+<text x="1100.0" y="305.0" font-size="12" fill="#555" text-anchor="start">XH 2.54, VFAN1 jumper on VBB (24V)</text>
+<polyline points="500.0,284.5 1018.0,284.5" fill="none" stroke="#c2185b" stroke-width="4" stroke-linejoin="round"/>
+<rect x="712.4" y="275.5" width="95.2" height="18.0" rx="0" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="760.0" y="288.5" font-size="12" fill="#555" text-anchor="middle">28 AWG ribbon</text>
+<rect x="560.0" y="277.5" width="14.0" height="14.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
+<text x="490.0" y="289.5" font-size="14" fill="#212121" text-anchor="end" font-weight="bold">5R  F1</text>
+<rect x="1010.0" y="335.0" width="74.0" height="58.0" rx="3" fill="#fafafa" stroke="#212121" stroke-width="3"/>
+<rect x="1001.0" y="347.0" width="9.0" height="10.0" rx="0" fill="#212121" stroke="none" stroke-width="1.5"/>
+<rect x="1001.0" y="371.0" width="9.0" height="10.0" rx="0" fill="#212121" stroke="none" stroke-width="1.5"/>
+<rect x="1018.0" y="342.5" width="18.0" height="18.0" rx="0" fill="#6d4c41" stroke="#212121" stroke-width="1.5"/>
+<text x="1027.0" y="356.5" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">1</text>
+<text x="1060.0" y="356.5" font-size="13" fill="#212121" text-anchor="middle" font-weight="bold">signal</text>
+<rect x="1018.0" y="367.5" width="18.0" height="18.0" rx="0" fill="#212121" stroke="#212121" stroke-width="1.5"/>
+<text x="1027.0" y="381.5" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">2</text>
+<text x="1060.0" y="381.5" font-size="13" fill="#212121" text-anchor="middle" font-weight="bold">GND</text>
+<text x="1100.0" y="354.0" font-size="18" fill="#212121" text-anchor="start" font-weight="bold">TH0</text>
+<text x="1100.0" y="372.0" font-size="12" fill="#555" text-anchor="start">XH 2.54, no PT1000 jumper</text>
+<polyline points="500.0,351.5 1018.0,351.5" fill="none" stroke="#6d4c41" stroke-width="4" stroke-linejoin="round"/>
+<rect x="712.4" y="342.5" width="95.2" height="18.0" rx="0" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="760.0" y="355.5" font-size="12" fill="#555" text-anchor="middle">28 AWG ribbon</text>
+<rect x="560.0" y="344.5" width="14.0" height="14.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
+<text x="490.0" y="356.5" font-size="14" fill="#212121" text-anchor="end" font-weight="bold">1R  T0</text>
+<polyline points="500.0,376.5 1018.0,376.5" fill="none" stroke="#212121" stroke-width="4" stroke-linejoin="round"/>
+<rect x="686.8" y="367.5" width="146.4" height="18.0" rx="0" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="760.0" y="380.5" font-size="12" fill="#555" text-anchor="middle">28 AWG ribbon, splice</text>
+<rect x="560.0" y="369.5" width="14.0" height="14.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
+<text x="490.0" y="381.5" font-size="14" fill="#212121" text-anchor="end" font-weight="bold">4L  GND</text>
+<rect x="1018.0" y="407.5" width="66.0" height="22.0" rx="3" fill="#ef6c00" stroke="#212121" stroke-width="1.5"/>
+<text x="1051.0" y="423.5" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">hole 10</text>
+<rect x="1018.0" y="432.5" width="66.0" height="22.0" rx="3" fill="#212121" stroke="#212121" stroke-width="1.5"/>
+<text x="1051.0" y="448.5" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">hole 9</text>
+<rect x="1018.0" y="457.5" width="66.0" height="22.0" rx="3" fill="#7b1fa2" stroke="#212121" stroke-width="1.5"/>
+<text x="1051.0" y="473.5" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">hole 8</text>
+<rect x="1018.0" y="482.5" width="66.0" height="22.0" rx="3" fill="#2e7d32" stroke="#212121" stroke-width="1.5"/>
+<text x="1051.0" y="498.5" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">hole 6</text>
+<rect x="1018.0" y="507.5" width="66.0" height="22.0" rx="3" fill="#1565c0" stroke="#212121" stroke-width="1.5"/>
+<text x="1051.0" y="523.5" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">hole 5</text>
+<rect x="1018.0" y="532.5" width="66.0" height="22.0" rx="3" fill="#c9a400" stroke="#212121" stroke-width="1.5"/>
+<text x="1051.0" y="548.5" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">hole 3</text>
+<text x="1100.0" y="421.0" font-size="18" fill="#212121" text-anchor="start" font-weight="bold">EXP1</text>
+<text x="1100.0" y="439.0" font-size="12" fill="#555" text-anchor="start">2x5 header</text>
+<polyline points="1303.0,407.0 1356.0,407.0" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="1387.0,407.0 1440.0,407.0" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
+<rect x="1304.0" y="412.0" width="27.0" height="24.0" rx="0" fill="#212121" stroke="#616161" stroke-width="1.5"/>
+<text x="1317.5" y="428.0" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold">9</text>
+<rect x="1331.0" y="412.0" width="27.0" height="24.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
+<text x="1344.5" y="428.0" font-size="12" fill="#9e9e9e" text-anchor="middle">7</text>
+<rect x="1358.0" y="412.0" width="27.0" height="24.0" rx="0" fill="#1565c0" stroke="#616161" stroke-width="1.5"/>
+<text x="1371.5" y="428.0" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold">5</text>
+<rect x="1385.0" y="412.0" width="27.0" height="24.0" rx="0" fill="#c9a400" stroke="#616161" stroke-width="1.5"/>
+<text x="1398.5" y="428.0" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold">3</text>
+<rect x="1412.0" y="412.0" width="27.0" height="24.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
+<text x="1425.5" y="428.0" font-size="12" fill="#9e9e9e" text-anchor="middle">1</text>
+<rect x="1304.0" y="436.0" width="27.0" height="24.0" rx="0" fill="#ef6c00" stroke="#616161" stroke-width="1.5"/>
+<text x="1317.5" y="452.0" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold">10</text>
+<rect x="1331.0" y="436.0" width="27.0" height="24.0" rx="0" fill="#7b1fa2" stroke="#616161" stroke-width="1.5"/>
+<text x="1344.5" y="452.0" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold">8</text>
+<rect x="1358.0" y="436.0" width="27.0" height="24.0" rx="0" fill="#2e7d32" stroke="#616161" stroke-width="1.5"/>
+<text x="1371.5" y="452.0" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold">6</text>
+<rect x="1385.0" y="436.0" width="27.0" height="24.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
+<text x="1398.5" y="452.0" font-size="12" fill="#9e9e9e" text-anchor="middle">4</text>
+<rect x="1412.0" y="436.0" width="27.0" height="24.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
+<text x="1425.5" y="452.0" font-size="12" fill="#9e9e9e" text-anchor="middle">2</text>
+<text x="1304.0" y="476.0" font-size="13" fill="#b71c1c" text-anchor="start">wires to you, key up</text>
+<polyline points="500.0,418.5 1018.0,418.5" fill="none" stroke="#ef6c00" stroke-width="4" stroke-linejoin="round"/>
+<rect x="712.4" y="409.5" width="95.2" height="18.0" rx="0" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="760.0" y="422.5" font-size="12" fill="#555" text-anchor="middle">28 AWG ribbon</text>
+<rect x="560.0" y="411.5" width="14.0" height="14.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
+<text x="490.0" y="423.5" font-size="14" fill="#212121" text-anchor="end" font-weight="bold">4R  5V</text>
+<polyline points="500.0,443.5 1018.0,443.5" fill="none" stroke="#212121" stroke-width="4" stroke-linejoin="round"/>
+<rect x="686.8" y="434.5" width="146.4" height="18.0" rx="0" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="760.0" y="447.5" font-size="12" fill="#555" text-anchor="middle">28 AWG ribbon, splice</text>
+<rect x="560.0" y="436.5" width="14.0" height="14.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
+<text x="490.0" y="448.5" font-size="14" fill="#212121" text-anchor="end" font-weight="bold">4L  GND</text>
+<polyline points="500.0,468.5 1018.0,468.5" fill="none" stroke="#7b1fa2" stroke-width="4" stroke-linejoin="round"/>
+<rect x="712.4" y="459.5" width="95.2" height="18.0" rx="0" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="760.0" y="472.5" font-size="12" fill="#555" text-anchor="middle">28 AWG ribbon</text>
+<rect x="560.0" y="461.5" width="14.0" height="14.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
+<text x="490.0" y="473.5" font-size="14" fill="#212121" text-anchor="end" font-weight="bold">3R  CS</text>
+<polyline points="500.0,493.5 1018.0,493.5" fill="none" stroke="#2e7d32" stroke-width="4" stroke-linejoin="round"/>
+<rect x="712.4" y="484.5" width="95.2" height="18.0" rx="0" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="760.0" y="497.5" font-size="12" fill="#555" text-anchor="middle">28 AWG ribbon</text>
+<rect x="560.0" y="486.5" width="14.0" height="14.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
+<text x="490.0" y="498.5" font-size="14" fill="#212121" text-anchor="end" font-weight="bold">1L  MISO</text>
+<polyline points="500.0,518.5 1018.0,518.5" fill="none" stroke="#1565c0" stroke-width="4" stroke-linejoin="round"/>
+<rect x="712.4" y="509.5" width="95.2" height="18.0" rx="0" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="760.0" y="522.5" font-size="12" fill="#555" text-anchor="middle">28 AWG ribbon</text>
+<rect x="560.0" y="511.5" width="14.0" height="14.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
+<text x="490.0" y="523.5" font-size="14" fill="#212121" text-anchor="end" font-weight="bold">3L  MOSI</text>
+<polyline points="500.0,543.5 1018.0,543.5" fill="none" stroke="#c9a400" stroke-width="4" stroke-linejoin="round"/>
+<rect x="712.4" y="534.5" width="95.2" height="18.0" rx="0" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="760.0" y="547.5" font-size="12" fill="#555" text-anchor="middle">28 AWG ribbon</text>
+<rect x="560.0" y="536.5" width="14.0" height="14.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
+<text x="490.0" y="548.5" font-size="14" fill="#212121" text-anchor="end" font-weight="bold">2L  SCLK</text>
+<rect x="1018.0" y="574.5" width="66.0" height="22.0" rx="3" fill="#00838f" stroke="#212121" stroke-width="1.5"/>
+<text x="1051.0" y="590.5" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">hole 7</text>
+<text x="1100.0" y="588.0" font-size="18" fill="#212121" text-anchor="start" font-weight="bold">EXP2</text>
+<text x="1100.0" y="606.0" font-size="12" fill="#555" text-anchor="start">2x5 header, LEVEL 5V max</text>
+<polyline points="1303.0,574.0 1356.0,574.0" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="1387.0,574.0 1440.0,574.0" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
+<rect x="1304.0" y="579.0" width="27.0" height="24.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
+<text x="1317.5" y="595.0" font-size="12" fill="#9e9e9e" text-anchor="middle">9</text>
+<rect x="1331.0" y="579.0" width="27.0" height="24.0" rx="0" fill="#00838f" stroke="#616161" stroke-width="1.5"/>
+<text x="1344.5" y="595.0" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold">7</text>
+<rect x="1358.0" y="579.0" width="27.0" height="24.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
+<text x="1371.5" y="595.0" font-size="12" fill="#9e9e9e" text-anchor="middle">5</text>
+<rect x="1385.0" y="579.0" width="27.0" height="24.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
+<text x="1398.5" y="595.0" font-size="12" fill="#9e9e9e" text-anchor="middle">3</text>
+<rect x="1412.0" y="579.0" width="27.0" height="24.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
+<text x="1425.5" y="595.0" font-size="12" fill="#9e9e9e" text-anchor="middle">1</text>
+<rect x="1304.0" y="603.0" width="27.0" height="24.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
+<text x="1317.5" y="619.0" font-size="12" fill="#9e9e9e" text-anchor="middle">10</text>
+<rect x="1331.0" y="603.0" width="27.0" height="24.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
+<text x="1344.5" y="619.0" font-size="12" fill="#9e9e9e" text-anchor="middle">8</text>
+<rect x="1358.0" y="603.0" width="27.0" height="24.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
+<text x="1371.5" y="619.0" font-size="12" fill="#9e9e9e" text-anchor="middle">6</text>
+<rect x="1385.0" y="603.0" width="27.0" height="24.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
+<text x="1398.5" y="619.0" font-size="12" fill="#9e9e9e" text-anchor="middle">4</text>
+<rect x="1412.0" y="603.0" width="27.0" height="24.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
+<text x="1425.5" y="619.0" font-size="12" fill="#9e9e9e" text-anchor="middle">2</text>
+<text x="1304.0" y="643.0" font-size="13" fill="#b71c1c" text-anchor="start">wires to you, key up</text>
+<polyline points="500.0,585.5 1018.0,585.5" fill="none" stroke="#00838f" stroke-width="4" stroke-linejoin="round"/>
+<rect x="712.4" y="576.5" width="95.2" height="18.0" rx="0" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="760.0" y="589.5" font-size="12" fill="#555" text-anchor="middle">28 AWG ribbon</text>
+<rect x="560.0" y="578.5" width="14.0" height="14.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
+<text x="490.0" y="590.5" font-size="14" fill="#212121" text-anchor="end" font-weight="bold">2R  LEVEL</text>
+<rect x="1010.0" y="636.0" width="74.0" height="33.0" rx="3" fill="#fafafa" stroke="#212121" stroke-width="3"/>
+<rect x="1018.0" y="643.5" width="18.0" height="18.0" rx="0" fill="#2e7d32" stroke="#212121" stroke-width="1.5"/>
+<text x="1027.0" y="657.5" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">1</text>
+<text x="1060.0" y="657.5" font-size="13" fill="#212121" text-anchor="middle" font-weight="bold">PE</text>
+<text x="1100.0" y="655.0" font-size="18" fill="#212121" text-anchor="start" font-weight="bold">PSU EARTH</text>
+<text x="1100.0" y="673.0" font-size="12" fill="#555" text-anchor="start">ring terminal, not GND</text>
+<polyline points="500.0,652.5 1018.0,652.5" fill="none" stroke="#2e7d32" stroke-width="4" stroke-linejoin="round"/>
+<rect x="712.4" y="643.5" width="95.2" height="18.0" rx="0" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="760.0" y="656.5" font-size="12" fill="#555" text-anchor="middle">28 AWG ribbon</text>
+<rect x="560.0" y="645.5" width="14.0" height="14.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
+<text x="490.0" y="657.5" font-size="14" fill="#212121" text-anchor="end" font-weight="bold">5L  CH-GND</text>
 <polyline points="40.0,721.0 1440.0,721.0" fill="none" stroke="#bdbdbd" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="6 5"/>
-<text x="40.0" y="742.0" font-size="19" fill="#212121" text-anchor="start" font-weight="bold">E MOTOR</text>
-<text x="40.0" y="760.0" font-size="13" fill="#555" text-anchor="start">6-way PH 2.0, 4 contacts</text>
-<rect x="40.0" y="770.0" width="120.0" height="22.0" rx="0" fill="#ffffff" stroke="#616161" stroke-width="1.5"/>
-<rect x="43.0" y="774.0" width="7.0" height="14.0" rx="0" fill="#2e7d32" stroke="none" stroke-width="1.5"/>
-<text x="154.0" y="786.0" font-size="13" fill="#212121" text-anchor="end" font-weight="bold">A1</text>
-<rect x="40.0" y="792.0" width="120.0" height="22.0" rx="0" fill="#ffffff" stroke="#616161" stroke-width="1.5"/>
-<rect x="43.0" y="796.0" width="7.0" height="14.0" rx="0" fill="#c9a400" stroke="none" stroke-width="1.5"/>
-<text x="154.0" y="808.0" font-size="13" fill="#212121" text-anchor="end" font-weight="bold">A2</text>
-<rect x="40.0" y="814.0" width="120.0" height="22.0" rx="0" fill="#ffffff" stroke="#616161" stroke-width="1.5"/>
-<rect x="43.0" y="818.0" width="7.0" height="14.0" rx="0" fill="#1565c0" stroke="none" stroke-width="1.5"/>
-<text x="154.0" y="830.0" font-size="13" fill="#212121" text-anchor="end" font-weight="bold">B1</text>
-<rect x="40.0" y="836.0" width="120.0" height="22.0" rx="0" fill="#ffffff" stroke="#616161" stroke-width="1.5"/>
-<rect x="43.0" y="840.0" width="7.0" height="14.0" rx="0" fill="#7b1fa2" stroke="none" stroke-width="1.5"/>
-<text x="154.0" y="852.0" font-size="13" fill="#212121" text-anchor="end" font-weight="bold">B2</text>
-<rect x="174.0" y="776.0" width="27.0" height="26.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
-<text x="187.5" y="794.0" font-size="12" fill="#757575" text-anchor="middle">1</text>
-<rect x="174.0" y="802.0" width="27.0" height="22.0" rx="0" fill="#fff" stroke="#bdbdbd" stroke-width="1.5"/>
-<rect x="201.0" y="776.0" width="27.0" height="26.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
-<text x="214.5" y="794.0" font-size="12" fill="#757575" text-anchor="middle">2</text>
-<rect x="201.0" y="802.0" width="27.0" height="22.0" rx="0" fill="#fff" stroke="#bdbdbd" stroke-width="1.5"/>
-<rect x="228.0" y="776.0" width="27.0" height="26.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
-<text x="241.5" y="794.0" font-size="12" fill="#757575" text-anchor="middle">3</text>
-<rect x="228.0" y="802.0" width="27.0" height="22.0" rx="0" fill="#fff" stroke="#bdbdbd" stroke-width="1.5"/>
-<rect x="255.0" y="776.0" width="27.0" height="26.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
-<text x="268.5" y="794.0" font-size="12" fill="#757575" text-anchor="middle">4</text>
-<rect x="255.0" y="802.0" width="27.0" height="22.0" rx="0" fill="#fff" stroke="#bdbdbd" stroke-width="1.5"/>
-<rect x="282.0" y="776.0" width="27.0" height="26.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
-<text x="295.5" y="794.0" font-size="12" fill="#757575" text-anchor="middle">5</text>
-<rect x="282.0" y="802.0" width="27.0" height="22.0" rx="0" fill="#fff" stroke="#bdbdbd" stroke-width="1.5"/>
-<rect x="309.0" y="776.0" width="27.0" height="26.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
-<text x="322.5" y="794.0" font-size="12" fill="#757575" text-anchor="middle">6</text>
-<rect x="309.0" y="802.0" width="27.0" height="22.0" rx="0" fill="#fff" stroke="#bdbdbd" stroke-width="1.5"/>
-<polyline points="170.0,771.0 170.0,802.0" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
-<polyline points="340.0,771.0 340.0,802.0" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
-<polyline points="169.0,771.0 182.5,771.0" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
-<polyline points="192.5,771.0 317.5,771.0" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
-<polyline points="327.5,771.0 341.0,771.0" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
-<rect x="990.0" y="730.0" width="300.0" height="117.0" rx="5" fill="#f5f5f5" stroke="#424242" stroke-width="1.5"/>
-<text x="1000.0" y="747.0" font-size="15" fill="#212121" text-anchor="start" font-weight="bold">M4</text>
-<text x="1282.0" y="747.0" font-size="12" fill="#555" text-anchor="end">XH 2.54, driver slot 4</text>
-<text x="1016.0" y="768.0" font-size="14" fill="#212121" text-anchor="start" font-weight="bold">2B</text>
-<polyline points="620.0,763.0 1000.0,763.0" fill="none" stroke="#7b1fa2" stroke-width="4" stroke-linejoin="round"/>
-<circle cx="1003.0" cy="763.0" r="6" fill="#7b1fa2" stroke="none" stroke-width="1.5"/>
-<circle cx="617.0" cy="763.0" r="6" fill="#7b1fa2" stroke="none" stroke-width="1.5"/>
-<text x="600.0" y="768.0" font-size="14" fill="#212121" text-anchor="end" font-weight="bold">B2</text>
-<text x="400.0" y="768.0" font-size="13" fill="#757575" text-anchor="start">E MOTOR</text>
-<rect x="799.8" y="754.0" width="50.4" height="18.0" rx="0" fill="#ffffff" stroke="none" stroke-width="1.5"/>
-<text x="825.0" y="767.0" font-size="12" fill="#555" text-anchor="middle">24 AWG</text>
-<rect x="362.0" y="756.0" width="14.0" height="14.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
-<text x="1016.0" y="791.5" font-size="14" fill="#212121" text-anchor="start" font-weight="bold">2A</text>
-<polyline points="620.0,786.5 1000.0,786.5" fill="none" stroke="#1565c0" stroke-width="4" stroke-linejoin="round"/>
-<circle cx="1003.0" cy="786.5" r="6" fill="#1565c0" stroke="none" stroke-width="1.5"/>
-<circle cx="617.0" cy="786.5" r="6" fill="#1565c0" stroke="none" stroke-width="1.5"/>
-<text x="600.0" y="791.5" font-size="14" fill="#212121" text-anchor="end" font-weight="bold">B1</text>
-<text x="400.0" y="791.5" font-size="13" fill="#757575" text-anchor="start">E MOTOR</text>
-<rect x="799.8" y="777.5" width="50.4" height="18.0" rx="0" fill="#ffffff" stroke="none" stroke-width="1.5"/>
-<text x="825.0" y="790.5" font-size="12" fill="#555" text-anchor="middle">24 AWG</text>
-<rect x="362.0" y="779.5" width="14.0" height="14.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
-<text x="1016.0" y="815.0" font-size="14" fill="#212121" text-anchor="start" font-weight="bold">1A</text>
-<polyline points="620.0,810.0 1000.0,810.0" fill="none" stroke="#2e7d32" stroke-width="4" stroke-linejoin="round"/>
-<circle cx="1003.0" cy="810.0" r="6" fill="#2e7d32" stroke="none" stroke-width="1.5"/>
-<circle cx="617.0" cy="810.0" r="6" fill="#2e7d32" stroke="none" stroke-width="1.5"/>
-<text x="600.0" y="815.0" font-size="14" fill="#212121" text-anchor="end" font-weight="bold">A1</text>
-<text x="400.0" y="815.0" font-size="13" fill="#757575" text-anchor="start">E MOTOR</text>
-<rect x="799.8" y="801.0" width="50.4" height="18.0" rx="0" fill="#ffffff" stroke="none" stroke-width="1.5"/>
-<text x="825.0" y="814.0" font-size="12" fill="#555" text-anchor="middle">24 AWG</text>
-<rect x="362.0" y="803.0" width="14.0" height="14.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
-<text x="1016.0" y="838.5" font-size="14" fill="#212121" text-anchor="start" font-weight="bold">1B</text>
-<polyline points="620.0,833.5 1000.0,833.5" fill="none" stroke="#c9a400" stroke-width="4" stroke-linejoin="round"/>
-<circle cx="1003.0" cy="833.5" r="6" fill="#c9a400" stroke="none" stroke-width="1.5"/>
-<circle cx="617.0" cy="833.5" r="6" fill="#c9a400" stroke="none" stroke-width="1.5"/>
-<text x="600.0" y="838.5" font-size="14" fill="#212121" text-anchor="end" font-weight="bold">A2</text>
-<text x="400.0" y="838.5" font-size="13" fill="#757575" text-anchor="start">E MOTOR</text>
-<rect x="799.8" y="824.5" width="50.4" height="18.0" rx="0" fill="#ffffff" stroke="none" stroke-width="1.5"/>
-<text x="825.0" y="837.5" font-size="12" fill="#555" text-anchor="middle">24 AWG</text>
-<rect x="362.0" y="826.5" width="14.0" height="14.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
-<rect x="1306.0" y="744.0" width="32.0" height="26.0" rx="0" fill="#c9a400" stroke="#616161" stroke-width="1.5"/>
-<text x="1322.0" y="762.0" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold">1B</text>
-<rect x="1338.0" y="744.0" width="32.0" height="26.0" rx="0" fill="#2e7d32" stroke="#616161" stroke-width="1.5"/>
-<text x="1354.0" y="762.0" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold">1A</text>
-<rect x="1370.0" y="744.0" width="32.0" height="26.0" rx="0" fill="#1565c0" stroke="#616161" stroke-width="1.5"/>
-<text x="1386.0" y="762.0" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold">2A</text>
-<rect x="1402.0" y="744.0" width="32.0" height="26.0" rx="0" fill="#7b1fa2" stroke="#616161" stroke-width="1.5"/>
-<text x="1418.0" y="762.0" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold">2B</text>
-<polyline points="1302.0,739.0 1302.0,774.0 1438.0,774.0 1438.0,739.0" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
-<polyline points="1301.0,739.0 1317.0,739.0" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
-<polyline points="1327.0,739.0 1413.0,739.0" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
-<polyline points="1423.0,739.0 1439.0,739.0" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
-<text x="40.0" y="1000.0" font-size="14" fill="#b71c1c" text-anchor="start">Sockets with thick walls: gaps = notches (PH: opening), seen into the socket. This equals the plug seen from the wire side with its ribs up. Seen from the hole side, it is mirrored.</text>
+<rect x="330.0" y="733.0" width="74.0" height="158.0" rx="3" fill="#fafafa" stroke="#212121" stroke-width="3"/>
+<rect x="321.0" y="745.0" width="9.0" height="10.0" rx="0" fill="#212121" stroke="none" stroke-width="1.5"/>
+<rect x="321.0" y="869.0" width="9.0" height="10.0" rx="0" fill="#212121" stroke="none" stroke-width="1.5"/>
+<rect x="378.0" y="740.5" width="18.0" height="18.0" rx="0" fill="#7b1fa2" stroke="#212121" stroke-width="1.5"/>
+<text x="387.0" y="754.5" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">1</text>
+<text x="355.0" y="754.5" font-size="13" fill="#212121" text-anchor="middle" font-weight="bold"></text>
+<rect x="378.0" y="765.5" width="18.0" height="18.0" rx="0" fill="#fff" stroke="#bdbdbd" stroke-width="1.5"/>
+<text x="387.0" y="779.5" font-size="13" fill="#9e9e9e" text-anchor="middle">2</text>
+<text x="355.0" y="779.5" font-size="13" fill="#9e9e9e" text-anchor="middle">empty</text>
+<rect x="378.0" y="790.5" width="18.0" height="18.0" rx="0" fill="#1565c0" stroke="#212121" stroke-width="1.5"/>
+<text x="387.0" y="804.5" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">3</text>
+<text x="355.0" y="804.5" font-size="13" fill="#212121" text-anchor="middle" font-weight="bold"></text>
+<rect x="378.0" y="815.5" width="18.0" height="18.0" rx="0" fill="#2e7d32" stroke="#212121" stroke-width="1.5"/>
+<text x="387.0" y="829.5" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">4</text>
+<text x="355.0" y="829.5" font-size="13" fill="#212121" text-anchor="middle" font-weight="bold"></text>
+<rect x="378.0" y="840.5" width="18.0" height="18.0" rx="0" fill="#fff" stroke="#bdbdbd" stroke-width="1.5"/>
+<text x="387.0" y="854.5" font-size="13" fill="#9e9e9e" text-anchor="middle">5</text>
+<text x="355.0" y="854.5" font-size="13" fill="#9e9e9e" text-anchor="middle">empty</text>
+<rect x="378.0" y="865.5" width="18.0" height="18.0" rx="0" fill="#c9a400" stroke="#212121" stroke-width="1.5"/>
+<text x="387.0" y="879.5" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">6</text>
+<text x="355.0" y="879.5" font-size="13" fill="#212121" text-anchor="middle" font-weight="bold"></text>
+<text x="40.0" y="752.0" font-size="19" fill="#212121" text-anchor="start" font-weight="bold">E MOTOR</text>
+<text x="40.0" y="770.0" font-size="13" fill="#555" text-anchor="start">6-hole PH 2.0</text>
+<text x="40.0" y="791.0" font-size="13" fill="#b71c1c" text-anchor="start">Old plug has wires in other holes?</text>
+<text x="40.0" y="808.0" font-size="13" fill="#b71c1c" text-anchor="start">Then use those, in the same order.</text>
+<text x="40.0" y="825.0" font-size="13" fill="#b71c1c" text-anchor="start">Only vibrates? Power off, then swap</text>
+<text x="40.0" y="842.0" font-size="13" fill="#b71c1c" text-anchor="start">the wires of holes 3 and 4.</text>
+<rect x="1010.0" y="758.0" width="74.0" height="108.0" rx="3" fill="#fafafa" stroke="#212121" stroke-width="3"/>
+<rect x="1001.0" y="770.0" width="9.0" height="10.0" rx="0" fill="#212121" stroke="none" stroke-width="1.5"/>
+<rect x="1001.0" y="844.0" width="9.0" height="10.0" rx="0" fill="#212121" stroke="none" stroke-width="1.5"/>
+<rect x="1018.0" y="765.5" width="18.0" height="18.0" rx="0" fill="#7b1fa2" stroke="#212121" stroke-width="1.5"/>
+<text x="1027.0" y="779.5" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">1</text>
+<text x="1060.0" y="779.5" font-size="13" fill="#212121" text-anchor="middle" font-weight="bold"></text>
+<rect x="1018.0" y="790.5" width="18.0" height="18.0" rx="0" fill="#1565c0" stroke="#212121" stroke-width="1.5"/>
+<text x="1027.0" y="804.5" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">2</text>
+<text x="1060.0" y="804.5" font-size="13" fill="#212121" text-anchor="middle" font-weight="bold"></text>
+<rect x="1018.0" y="815.5" width="18.0" height="18.0" rx="0" fill="#2e7d32" stroke="#212121" stroke-width="1.5"/>
+<text x="1027.0" y="829.5" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">3</text>
+<text x="1060.0" y="829.5" font-size="13" fill="#212121" text-anchor="middle" font-weight="bold"></text>
+<rect x="1018.0" y="840.5" width="18.0" height="18.0" rx="0" fill="#c9a400" stroke="#212121" stroke-width="1.5"/>
+<text x="1027.0" y="854.5" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">4</text>
+<text x="1060.0" y="854.5" font-size="13" fill="#212121" text-anchor="middle" font-weight="bold"></text>
+<text x="1100.0" y="777.0" font-size="18" fill="#212121" text-anchor="start" font-weight="bold">M4</text>
+<text x="1100.0" y="795.0" font-size="12" fill="#555" text-anchor="start">XH 2.54, driver slot 4</text>
+<polyline points="396.0,749.5 420.0,749.5 530.0,774.5 1018.0,774.5" fill="none" stroke="#7b1fa2" stroke-width="4" stroke-linejoin="round"/>
+<rect x="734.8" y="765.5" width="50.4" height="18.0" rx="0" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="760.0" y="778.5" font-size="12" fill="#555" text-anchor="middle">24 AWG</text>
+<rect x="560.0" y="767.5" width="14.0" height="14.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
+<polyline points="396.0,799.5 1018.0,799.5" fill="none" stroke="#1565c0" stroke-width="4" stroke-linejoin="round"/>
+<rect x="734.8" y="790.5" width="50.4" height="18.0" rx="0" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="760.0" y="803.5" font-size="12" fill="#555" text-anchor="middle">24 AWG</text>
+<rect x="560.0" y="792.5" width="14.0" height="14.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
+<polyline points="396.0,824.5 1018.0,824.5" fill="none" stroke="#2e7d32" stroke-width="4" stroke-linejoin="round"/>
+<rect x="734.8" y="815.5" width="50.4" height="18.0" rx="0" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="760.0" y="828.5" font-size="12" fill="#555" text-anchor="middle">24 AWG</text>
+<rect x="560.0" y="817.5" width="14.0" height="14.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
+<polyline points="396.0,874.5 420.0,874.5 530.0,849.5 1018.0,849.5" fill="none" stroke="#c9a400" stroke-width="4" stroke-linejoin="round"/>
+<rect x="734.8" y="840.5" width="50.4" height="18.0" rx="0" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="760.0" y="853.5" font-size="12" fill="#555" text-anchor="middle">24 AWG</text>
+<rect x="560.0" y="842.5" width="14.0" height="14.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
 <text x="40.0" y="1024.0" font-size="14" fill="#555" text-anchor="start">Tick a box when the wire passed the continuity test from end to end and shows no short to its neighbours.</text>
 </svg>
