@@ -80,7 +80,8 @@ Female contacts in total: **39 XH, 29 PH, 14 Dupont**.
 
 ### Identify the pins first
 
-The pin order of some components is not documented. The sheets show those connectors without pin numbers. Work with the printer unplugged.
+The pin order of some components is not documented. Write your
+results into the numbered boxes on the sheets. Work with the printer unplugged.
 
 **With the old cables** (best): test continuity from each contact of the component plug to the plug on the stock mainboard, whose
 [pinout](https://github.com/codexnovus/reverse-engineering-the-kobra2-pro) is known, and copy that assignment.
@@ -132,6 +133,25 @@ Print the **[wiring diagram (PDF, 5 pages A4)](docs/wiring-diagram.pdf)** and ti
 
 `4L` means row 4, left column of the print head connector, seen into the header with the key notch on the left. The plug is the mirror image of
 the header. In the ribbon, neighbouring wires alternate between the two columns.
+
+### Direction of the PH and XH plugs
+
+The sheets show each socket with a thick wall. The gaps in the wall are the notches, and they always point **up**. On sheet 1, white marks show the
+side of the notches on the M5P. Hold the plug with the ribs up and the **wires towards you**: the positions are then in the same order as in
+the drawing. Seen from the hole side, the order is mirrored.
+
+With the notches up, from left to right:
+
+| M5P socket | 1 | 2 | 3 | 4 | Notches on the board |
+|:-----------|:--|:--|:--|:--|:---------------------|
+| M1, M2, M3A, M3B, M4 | 1B | 1A | 2A | 2B | left |
+| MIN1-MIN4 | signal | GND | 5V, empty | | right |
+| FAN0, FAN1, FAN | + | - | | | right |
+| TH0, TB | GND | signal | | | top |
+
+"Notches on the board" refers to the board oriented as on sheet 1. On components without a documented pin order, the drawing has numbered
+boxes: measure, then write the pin names in. The order `S`, `G`, `V` of the Y switch comes from a photo of the Kobra 2 Pro, so compare it with
+the print on your board. The bed accelerometer has no notch drawing. Follow the print on its board.
 
 ### Three things that can destroy hardware
 

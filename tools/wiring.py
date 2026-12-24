@@ -50,7 +50,7 @@ PLUG = {
     "X MOTOR": MOTOR_PLUG, "Y MOTOR": MOTOR_PLUG, "Z MOTOR L": MOTOR_PLUG,
     "Z MOTOR R": MOTOR_PLUG, "X SWITCH": "3-way XH 2.54",
     "Y SWITCH": "3-way XH 2.54, V empty", "FILAMENT": "3-way XH 2.54",
-    "X CHASSIS": "as on the old cable", "BED ACCEL": "7-way PH 2.0",
+    "X CHASSIS": "as on the old cable", "BED ACCEL": "7-way PH 2.0, order as printed on the board",
     "HEIGHT SW": "2-way PH 2.0", "BED NTC": "own lead, XH 2.54",
     "BOARD FAN": "own lead, XH 2.54",
 }
@@ -58,6 +58,20 @@ PLUG = {
 # drawing shows signal names without pin numbers.
 MEASURE = {name for name in STOCK
            if name not in ("PRINT HEAD", "BED ACCEL")}
+# Component sockets drawn with the notches up, left to right. Positions without
+# a name are not documented: the sheet leaves a box to write the pin in.
+KEYED = {
+    "E MOTOR": [None] * 6, "X MOTOR": [None] * 6, "Y MOTOR": [None] * 6,
+    "Z MOTOR L": [None] * 6, "Z MOTOR R": [None] * 6,
+    "X SWITCH": [None] * 3, "Y SWITCH": ["S", "G", "V"],
+    "FILAMENT": [None] * 3, "HEIGHT SW": [None] * 2,
+}
+# M5P sockets: side of the notches, board oriented as on sheet 1. Source:
+# "BIGTREETECH MANTA M5P V1.0-SIZE-top.pdf"
+NOTCH = {"M1": "left", "M2": "left", "M3A": "left", "M3B": "left",
+         "M4": "left", "MIN1": "right", "MIN2": "right", "MIN3": "right",
+         "MIN4": "right", "FAN0": "right", "FAN1": "right", "FAN": "right",
+         "TH0": "top", "TB": "top", "EXP1": "top", "EXP2": "top"}
 # Shown below the connector drawing
 NOTES = {"PRINT HEAD": [
     "Seen into the header on the print head,",
@@ -143,7 +157,7 @@ HARNESS = {
     "Z axis, bed and fan": [
         ("Z MOTOR L", [("M3A", "XH 2.54, driver slot 3", motor())]),
         ("Z MOTOR R", [("M3B", "XH 2.54, driver slot 3", motor())]),
-        ("BED ACCEL", [("SPI", "2x4 header", [
+        ("BED ACCEL", [("SPI", "2x4 header, no notch, as on sheet 1", [
             ("1 5V", ["1"], ORANGE, SIGNAL, None),
             ("2 GND", ["2"], BLACK, SIGNAL, None),
             ("3 PC0", ["3"], PURPLE, SIGNAL, "lis2dw bed.cs_pin"),
@@ -314,6 +328,11 @@ def draw_stock(sheet, x, y, stock, colours):
             sheet.text(x + (j + 1) * cell - 6, y + i * step + step / 2 + 5,
                        name, 13, "#212121" if colour else "#9e9e9e", "end",
                        bool(colour))
+    if stock in KEYED:
+        names = {name: colours[name] for row in rows for name in row}
+        cells = [(name or str(i + 1), names.get(name))
+                 for i, name in enumerate(KEYED[stock])]
+        draw_keyed(sheet, x + 134, y + 6, cells, 27, None in KEYED[stock])
     notes = NOTES.get(stock, [])
     for i, note in enumerate(notes):
         sheet.text(x, y + len(rows) * step + 26 + i * 19, note, 14, "#b71c1c")
@@ -327,8 +346,44 @@ GRIDS = {
 }
 
 
+def draw_keyed(sheet, x, y, cells, cell, write=False):
+    """Socket with the notches up. cells: (label, colour or None)."""
+    width, height = len(cells) * cell, 26
+    for i, (label, colour) in enumerate(cells):
+        sheet.rect(x + i * cell, y, cell, height, colour or "#fff", "#616161")
+        sheet.text(x + (i + 0.5) * cell, y + 18, label, 12,
+                   "#fff" if colour else "#757575", "middle", bool(colour))
+        if write:
+            sheet.rect(x + i * cell, y + height, cell, 22, "#fff", "#bdbdbd")
+    # Socket wall, open at the two notches
+    sheet.line([(x - 4, y - 5), (x - 4, y + height + 4),
+                (x + width + 4, y + height + 4), (x + width + 4, y - 5)]
+               if not write else
+               [(x - 4, y - 5), (x - 4, y + height)], BLACK, 3)
+    if write:
+        sheet.line([(x + width + 4, y - 5), (x + width + 4, y + height)],
+                   BLACK, 3)
+    gap, centre = 10, x + width / 2
+    offset = width / 2 - cell / 2 if len(cells) > 2 else width / 2 - 8
+    for x0, x1 in ((x - 5, centre - offset - gap / 2),
+                   (centre - offset + gap / 2, centre + offset - gap / 2),
+                   (centre + offset + gap / 2, x + width + 5)):
+        sheet.line([(x0, y - 5), (x1, y - 5)], BLACK, 3)
+
+
+def draw_m5p(sheet, x, y, connector, rows):
+    """M5P socket turned so that the notches point up."""
+    order = rows[::-1] if NOTCH[connector] == "left" else rows
+    cells = [(row[0].split()[0], row[2] if row[1] else None) for row in order]
+    draw_keyed(sheet, x, y, cells, 32 if len(cells) == 4 else 38)
+
+
 def draw_grid(sheet, x, y, connector, rows):
     """Pin position on a 2-row header, oriented like the M5P pinout."""
+    if connector in NOTCH:
+        # Wall with the single key notch in the middle
+        sheet.line([(x - 1, y - 5), (x + 52, y - 5)], BLACK, 3)
+        sheet.line([(x + 83, y - 5), (x + 136, y - 5)], BLACK, 3)
     used = {t.split()[0]: colour for t, pins, colour, _, _ in rows if pins}
     for i, line in enumerate(GRIDS[connector]):
         for j, pin in enumerate(line):
@@ -376,7 +431,9 @@ def harness_sheet(number, title, stocks):
                 sheet.text(825, ry + 4, wire, 12, "#555", "middle")
                 sheet.rect(362, ry - 7, 14, 14, "#fff", "#616161")
             if connector in GRIDS:
-                draw_grid(sheet, 1304, y, connector, rows)
+                draw_grid(sheet, 1304, y + 6, connector, rows)
+            elif connector in NOTCH:
+                draw_m5p(sheet, 1306, y + 14, connector, rows)
             y += box + 9
         left = y = max(y, left + 12 + height) + 12
         if stock != stocks[-1][0]:
@@ -386,7 +443,11 @@ def harness_sheet(number, title, stocks):
               for i, row in enumerate(STOCK[s]) for j in range(len(row))
               if pin_id(s, i, j) not in pin_colours(targets)]
     assert not unused, unused
-    assert y < 1022, (title, y)
+    assert y < 978, (title, y)
+    sheet.text(40, 1000, "Sockets with thick walls: gaps = notches (PH: opening), "
+               "seen into the socket. This equals the plug seen from the wire "
+               "side with its ribs up. Seen from the hole side, it is mirrored.", 14,
+               "#b71c1c")
     sheet.text(40, 1024, "Tick a box when the wire passed the continuity test "
                "from end to end and shows no short to its neighbours.",
                14, "#555")
@@ -426,7 +487,8 @@ SOURCE_COLOURS = {
 def overview_sheet():
     sheet = Sheet(1, "Overview: which cable goes where",
                   "Manta M5P seen from above, orientation as in the "
-                  "BIGTREETECH pinout. Grey connectors stay empty.")
+                  "BIGTREETECH pinout. Grey connectors stay empty. White marks: "
+                  "notch side of the socket.")
     scale, ox, oy = 0.93, 40, 105
 
     def place(rect):
@@ -456,6 +518,13 @@ def overview_sheet():
         stock = sources.get(connector, [None])[0]
         sheet.rect(x, y, w, h, SOURCE_COLOURS.get(stock, "#cfd8dc"),
                    "#263238", r=3)
+        side = NOTCH.get(connector) if stock else None
+        for t in (0.25, 0.75) if side and "EXP" not in connector else (0.5,):
+            if side == "top":
+                sheet.rect(x + w * t - 5, y - 2, 10, 7, "#fff", BLACK, 1)
+            elif side:
+                sheet.rect(x - 2 if side == "left" else x + w - 5,
+                           y + h * t - 5, 7, 10, "#fff", BLACK, 1)
         size = 11 if w < 50 and len(connector) > 4 else 13
         colour = "#fff" if stock else "#607d8b"
         lines = connector.split("-") if size == 11 else [connector]

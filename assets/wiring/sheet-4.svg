@@ -18,6 +18,29 @@
 <rect x="40.0" y="224.0" width="120.0" height="22.0" rx="0" fill="#ffffff" stroke="#616161" stroke-width="1.5"/>
 <rect x="43.0" y="228.0" width="7.0" height="14.0" rx="0" fill="#7b1fa2" stroke="none" stroke-width="1.5"/>
 <text x="154.0" y="240.0" font-size="13" fill="#212121" text-anchor="end" font-weight="bold">B2</text>
+<rect x="174.0" y="164.0" width="27.0" height="26.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
+<text x="187.5" y="182.0" font-size="12" fill="#757575" text-anchor="middle">1</text>
+<rect x="174.0" y="190.0" width="27.0" height="22.0" rx="0" fill="#fff" stroke="#bdbdbd" stroke-width="1.5"/>
+<rect x="201.0" y="164.0" width="27.0" height="26.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
+<text x="214.5" y="182.0" font-size="12" fill="#757575" text-anchor="middle">2</text>
+<rect x="201.0" y="190.0" width="27.0" height="22.0" rx="0" fill="#fff" stroke="#bdbdbd" stroke-width="1.5"/>
+<rect x="228.0" y="164.0" width="27.0" height="26.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
+<text x="241.5" y="182.0" font-size="12" fill="#757575" text-anchor="middle">3</text>
+<rect x="228.0" y="190.0" width="27.0" height="22.0" rx="0" fill="#fff" stroke="#bdbdbd" stroke-width="1.5"/>
+<rect x="255.0" y="164.0" width="27.0" height="26.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
+<text x="268.5" y="182.0" font-size="12" fill="#757575" text-anchor="middle">4</text>
+<rect x="255.0" y="190.0" width="27.0" height="22.0" rx="0" fill="#fff" stroke="#bdbdbd" stroke-width="1.5"/>
+<rect x="282.0" y="164.0" width="27.0" height="26.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
+<text x="295.5" y="182.0" font-size="12" fill="#757575" text-anchor="middle">5</text>
+<rect x="282.0" y="190.0" width="27.0" height="22.0" rx="0" fill="#fff" stroke="#bdbdbd" stroke-width="1.5"/>
+<rect x="309.0" y="164.0" width="27.0" height="26.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
+<text x="322.5" y="182.0" font-size="12" fill="#757575" text-anchor="middle">6</text>
+<rect x="309.0" y="190.0" width="27.0" height="22.0" rx="0" fill="#fff" stroke="#bdbdbd" stroke-width="1.5"/>
+<polyline points="170.0,159.0 170.0,190.0" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="340.0,159.0 340.0,190.0" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="169.0,159.0 182.5,159.0" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="192.5,159.0 317.5,159.0" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="327.5,159.0 341.0,159.0" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
 <rect x="990.0" y="118.0" width="300.0" height="117.0" rx="5" fill="#f5f5f5" stroke="#424242" stroke-width="1.5"/>
 <text x="1000.0" y="135.0" font-size="15" fill="#212121" text-anchor="start" font-weight="bold">M1</text>
 <text x="1282.0" y="135.0" font-size="12" fill="#555" text-anchor="end">XH 2.54, driver slot 1</text>
@@ -57,6 +80,18 @@
 <rect x="799.8" y="212.5" width="50.4" height="18.0" rx="0" fill="#ffffff" stroke="none" stroke-width="1.5"/>
 <text x="825.0" y="225.5" font-size="12" fill="#555" text-anchor="middle">24 AWG</text>
 <rect x="362.0" y="214.5" width="14.0" height="14.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
+<rect x="1306.0" y="132.0" width="32.0" height="26.0" rx="0" fill="#c9a400" stroke="#616161" stroke-width="1.5"/>
+<text x="1322.0" y="150.0" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold">1B</text>
+<rect x="1338.0" y="132.0" width="32.0" height="26.0" rx="0" fill="#2e7d32" stroke="#616161" stroke-width="1.5"/>
+<text x="1354.0" y="150.0" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold">1A</text>
+<rect x="1370.0" y="132.0" width="32.0" height="26.0" rx="0" fill="#1565c0" stroke="#616161" stroke-width="1.5"/>
+<text x="1386.0" y="150.0" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold">2A</text>
+<rect x="1402.0" y="132.0" width="32.0" height="26.0" rx="0" fill="#7b1fa2" stroke="#616161" stroke-width="1.5"/>
+<text x="1418.0" y="150.0" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold">2B</text>
+<polyline points="1302.0,127.0 1302.0,162.0 1438.0,162.0 1438.0,127.0" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="1301.0,127.0 1317.0,127.0" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="1327.0,127.0 1413.0,127.0" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="1423.0,127.0 1439.0,127.0" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
 <polyline points="40.0,249.0 1440.0,249.0" fill="none" stroke="#bdbdbd" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="6 5"/>
 <text x="40.0" y="270.0" font-size="19" fill="#212121" text-anchor="start" font-weight="bold">X SWITCH</text>
 <text x="40.0" y="288.0" font-size="13" fill="#555" text-anchor="start">3-way XH 2.54</text>
@@ -66,6 +101,20 @@
 <rect x="40.0" y="320.0" width="120.0" height="22.0" rx="0" fill="#ffffff" stroke="#616161" stroke-width="1.5"/>
 <rect x="43.0" y="324.0" width="7.0" height="14.0" rx="0" fill="#212121" stroke="none" stroke-width="1.5"/>
 <text x="154.0" y="336.0" font-size="13" fill="#212121" text-anchor="end" font-weight="bold">G</text>
+<rect x="174.0" y="304.0" width="27.0" height="26.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
+<text x="187.5" y="322.0" font-size="12" fill="#757575" text-anchor="middle">1</text>
+<rect x="174.0" y="330.0" width="27.0" height="22.0" rx="0" fill="#fff" stroke="#bdbdbd" stroke-width="1.5"/>
+<rect x="201.0" y="304.0" width="27.0" height="26.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
+<text x="214.5" y="322.0" font-size="12" fill="#757575" text-anchor="middle">2</text>
+<rect x="201.0" y="330.0" width="27.0" height="22.0" rx="0" fill="#fff" stroke="#bdbdbd" stroke-width="1.5"/>
+<rect x="228.0" y="304.0" width="27.0" height="26.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
+<text x="241.5" y="322.0" font-size="12" fill="#757575" text-anchor="middle">3</text>
+<rect x="228.0" y="330.0" width="27.0" height="22.0" rx="0" fill="#fff" stroke="#bdbdbd" stroke-width="1.5"/>
+<polyline points="170.0,299.0 170.0,330.0" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="259.0,299.0 259.0,330.0" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="169.0,299.0 182.5,299.0" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="192.5,299.0 236.5,299.0" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="246.5,299.0 260.0,299.0" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
 <rect x="990.0" y="258.0" width="300.0" height="93.5" rx="5" fill="#f5f5f5" stroke="#424242" stroke-width="1.5"/>
 <text x="1000.0" y="275.0" font-size="15" fill="#212121" text-anchor="start" font-weight="bold">MIN1</text>
 <text x="1282.0" y="275.0" font-size="12" fill="#555" text-anchor="end">XH 2.54, no DIAG jumper</text>
@@ -89,6 +138,16 @@
 <rect x="362.0" y="307.5" width="14.0" height="14.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
 <text x="1016.0" y="343.0" font-size="14" fill="#9e9e9e" text-anchor="start">5V</text>
 <text x="1282.0" y="343.0" font-size="12" fill="#9e9e9e" text-anchor="end">leave empty</text>
+<rect x="1306.0" y="272.0" width="38.0" height="26.0" rx="0" fill="#00838f" stroke="#616161" stroke-width="1.5"/>
+<text x="1325.0" y="290.0" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold">PD3</text>
+<rect x="1344.0" y="272.0" width="38.0" height="26.0" rx="0" fill="#212121" stroke="#616161" stroke-width="1.5"/>
+<text x="1363.0" y="290.0" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold">GND</text>
+<rect x="1382.0" y="272.0" width="38.0" height="26.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
+<text x="1401.0" y="290.0" font-size="12" fill="#757575" text-anchor="middle">5V</text>
+<polyline points="1302.0,267.0 1302.0,302.0 1424.0,302.0 1424.0,267.0" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="1301.0,267.0 1320.0,267.0" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="1330.0,267.0 1396.0,267.0" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="1406.0,267.0 1425.0,267.0" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
 <polyline points="40.0,363.5 1440.0,363.5" fill="none" stroke="#bdbdbd" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="6 5"/>
 <text x="40.0" y="384.5" font-size="19" fill="#212121" text-anchor="start" font-weight="bold">FILAMENT</text>
 <text x="40.0" y="402.5" font-size="13" fill="#555" text-anchor="start">3-way XH 2.54</text>
@@ -98,6 +157,20 @@
 <rect x="40.0" y="434.5" width="120.0" height="22.0" rx="0" fill="#ffffff" stroke="#616161" stroke-width="1.5"/>
 <rect x="43.0" y="438.5" width="7.0" height="14.0" rx="0" fill="#212121" stroke="none" stroke-width="1.5"/>
 <text x="154.0" y="450.5" font-size="13" fill="#212121" text-anchor="end" font-weight="bold">G</text>
+<rect x="174.0" y="418.5" width="27.0" height="26.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
+<text x="187.5" y="436.5" font-size="12" fill="#757575" text-anchor="middle">1</text>
+<rect x="174.0" y="444.5" width="27.0" height="22.0" rx="0" fill="#fff" stroke="#bdbdbd" stroke-width="1.5"/>
+<rect x="201.0" y="418.5" width="27.0" height="26.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
+<text x="214.5" y="436.5" font-size="12" fill="#757575" text-anchor="middle">2</text>
+<rect x="201.0" y="444.5" width="27.0" height="22.0" rx="0" fill="#fff" stroke="#bdbdbd" stroke-width="1.5"/>
+<rect x="228.0" y="418.5" width="27.0" height="26.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
+<text x="241.5" y="436.5" font-size="12" fill="#757575" text-anchor="middle">3</text>
+<rect x="228.0" y="444.5" width="27.0" height="22.0" rx="0" fill="#fff" stroke="#bdbdbd" stroke-width="1.5"/>
+<polyline points="170.0,413.5 170.0,444.5" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="259.0,413.5 259.0,444.5" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="169.0,413.5 182.5,413.5" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="192.5,413.5 236.5,413.5" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="246.5,413.5 260.0,413.5" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
 <rect x="990.0" y="372.5" width="300.0" height="93.5" rx="5" fill="#f5f5f5" stroke="#424242" stroke-width="1.5"/>
 <text x="1000.0" y="389.5" font-size="15" fill="#212121" text-anchor="start" font-weight="bold">MIN4</text>
 <text x="1282.0" y="389.5" font-size="12" fill="#555" text-anchor="end">XH 2.54, no DIAG jumper</text>
@@ -121,6 +194,16 @@
 <rect x="362.0" y="422.0" width="14.0" height="14.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
 <text x="1016.0" y="457.5" font-size="14" fill="#9e9e9e" text-anchor="start">5V</text>
 <text x="1282.0" y="457.5" font-size="12" fill="#9e9e9e" text-anchor="end">leave empty</text>
+<rect x="1306.0" y="386.5" width="38.0" height="26.0" rx="0" fill="#c2185b" stroke="#616161" stroke-width="1.5"/>
+<text x="1325.0" y="404.5" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold">PC2</text>
+<rect x="1344.0" y="386.5" width="38.0" height="26.0" rx="0" fill="#212121" stroke="#616161" stroke-width="1.5"/>
+<text x="1363.0" y="404.5" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold">GND</text>
+<rect x="1382.0" y="386.5" width="38.0" height="26.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
+<text x="1401.0" y="404.5" font-size="12" fill="#757575" text-anchor="middle">5V</text>
+<polyline points="1302.0,381.5 1302.0,416.5 1424.0,416.5 1424.0,381.5" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="1301.0,381.5 1320.0,381.5" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="1330.0,381.5 1396.0,381.5" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="1406.0,381.5 1425.0,381.5" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
 <polyline points="40.0,478.0 1440.0,478.0" fill="none" stroke="#bdbdbd" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="6 5"/>
 <text x="40.0" y="499.0" font-size="19" fill="#212121" text-anchor="start" font-weight="bold">X CHASSIS</text>
 <text x="40.0" y="517.0" font-size="13" fill="#555" text-anchor="start">as on the old cable</text>
@@ -154,6 +237,29 @@
 <rect x="40.0" y="667.0" width="120.0" height="22.0" rx="0" fill="#ffffff" stroke="#616161" stroke-width="1.5"/>
 <rect x="43.0" y="671.0" width="7.0" height="14.0" rx="0" fill="#7b1fa2" stroke="none" stroke-width="1.5"/>
 <text x="154.0" y="683.0" font-size="13" fill="#212121" text-anchor="end" font-weight="bold">B2</text>
+<rect x="174.0" y="607.0" width="27.0" height="26.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
+<text x="187.5" y="625.0" font-size="12" fill="#757575" text-anchor="middle">1</text>
+<rect x="174.0" y="633.0" width="27.0" height="22.0" rx="0" fill="#fff" stroke="#bdbdbd" stroke-width="1.5"/>
+<rect x="201.0" y="607.0" width="27.0" height="26.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
+<text x="214.5" y="625.0" font-size="12" fill="#757575" text-anchor="middle">2</text>
+<rect x="201.0" y="633.0" width="27.0" height="22.0" rx="0" fill="#fff" stroke="#bdbdbd" stroke-width="1.5"/>
+<rect x="228.0" y="607.0" width="27.0" height="26.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
+<text x="241.5" y="625.0" font-size="12" fill="#757575" text-anchor="middle">3</text>
+<rect x="228.0" y="633.0" width="27.0" height="22.0" rx="0" fill="#fff" stroke="#bdbdbd" stroke-width="1.5"/>
+<rect x="255.0" y="607.0" width="27.0" height="26.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
+<text x="268.5" y="625.0" font-size="12" fill="#757575" text-anchor="middle">4</text>
+<rect x="255.0" y="633.0" width="27.0" height="22.0" rx="0" fill="#fff" stroke="#bdbdbd" stroke-width="1.5"/>
+<rect x="282.0" y="607.0" width="27.0" height="26.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
+<text x="295.5" y="625.0" font-size="12" fill="#757575" text-anchor="middle">5</text>
+<rect x="282.0" y="633.0" width="27.0" height="22.0" rx="0" fill="#fff" stroke="#bdbdbd" stroke-width="1.5"/>
+<rect x="309.0" y="607.0" width="27.0" height="26.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
+<text x="322.5" y="625.0" font-size="12" fill="#757575" text-anchor="middle">6</text>
+<rect x="309.0" y="633.0" width="27.0" height="22.0" rx="0" fill="#fff" stroke="#bdbdbd" stroke-width="1.5"/>
+<polyline points="170.0,602.0 170.0,633.0" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="340.0,602.0 340.0,633.0" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="169.0,602.0 182.5,602.0" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="192.5,602.0 317.5,602.0" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="327.5,602.0 341.0,602.0" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
 <rect x="990.0" y="561.0" width="300.0" height="117.0" rx="5" fill="#f5f5f5" stroke="#424242" stroke-width="1.5"/>
 <text x="1000.0" y="578.0" font-size="15" fill="#212121" text-anchor="start" font-weight="bold">M2</text>
 <text x="1282.0" y="578.0" font-size="12" fill="#555" text-anchor="end">XH 2.54, driver slot 2</text>
@@ -193,6 +299,18 @@
 <rect x="799.8" y="655.5" width="50.4" height="18.0" rx="0" fill="#ffffff" stroke="none" stroke-width="1.5"/>
 <text x="825.0" y="668.5" font-size="12" fill="#555" text-anchor="middle">24 AWG</text>
 <rect x="362.0" y="657.5" width="14.0" height="14.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
+<rect x="1306.0" y="575.0" width="32.0" height="26.0" rx="0" fill="#c9a400" stroke="#616161" stroke-width="1.5"/>
+<text x="1322.0" y="593.0" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold">1B</text>
+<rect x="1338.0" y="575.0" width="32.0" height="26.0" rx="0" fill="#2e7d32" stroke="#616161" stroke-width="1.5"/>
+<text x="1354.0" y="593.0" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold">1A</text>
+<rect x="1370.0" y="575.0" width="32.0" height="26.0" rx="0" fill="#1565c0" stroke="#616161" stroke-width="1.5"/>
+<text x="1386.0" y="593.0" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold">2A</text>
+<rect x="1402.0" y="575.0" width="32.0" height="26.0" rx="0" fill="#7b1fa2" stroke="#616161" stroke-width="1.5"/>
+<text x="1418.0" y="593.0" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold">2B</text>
+<polyline points="1302.0,570.0 1302.0,605.0 1438.0,605.0 1438.0,570.0" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="1301.0,570.0 1317.0,570.0" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="1327.0,570.0 1413.0,570.0" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="1423.0,570.0 1439.0,570.0" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
 <polyline points="40.0,692.0 1440.0,692.0" fill="none" stroke="#bdbdbd" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="6 5"/>
 <text x="40.0" y="713.0" font-size="19" fill="#212121" text-anchor="start" font-weight="bold">Y SWITCH</text>
 <text x="40.0" y="731.0" font-size="13" fill="#555" text-anchor="start">3-way XH 2.54, V empty</text>
@@ -202,6 +320,16 @@
 <rect x="40.0" y="763.0" width="120.0" height="22.0" rx="0" fill="#ffffff" stroke="#616161" stroke-width="1.5"/>
 <rect x="43.0" y="767.0" width="7.0" height="14.0" rx="0" fill="#212121" stroke="none" stroke-width="1.5"/>
 <text x="154.0" y="779.0" font-size="13" fill="#212121" text-anchor="end" font-weight="bold">G</text>
+<rect x="174.0" y="747.0" width="27.0" height="26.0" rx="0" fill="#00838f" stroke="#616161" stroke-width="1.5"/>
+<text x="187.5" y="765.0" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold">S</text>
+<rect x="201.0" y="747.0" width="27.0" height="26.0" rx="0" fill="#212121" stroke="#616161" stroke-width="1.5"/>
+<text x="214.5" y="765.0" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold">G</text>
+<rect x="228.0" y="747.0" width="27.0" height="26.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
+<text x="241.5" y="765.0" font-size="12" fill="#757575" text-anchor="middle">V</text>
+<polyline points="170.0,742.0 170.0,777.0 259.0,777.0 259.0,742.0" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="169.0,742.0 182.5,742.0" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="192.5,742.0 236.5,742.0" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="246.5,742.0 260.0,742.0" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
 <rect x="990.0" y="701.0" width="300.0" height="93.5" rx="5" fill="#f5f5f5" stroke="#424242" stroke-width="1.5"/>
 <text x="1000.0" y="718.0" font-size="15" fill="#212121" text-anchor="start" font-weight="bold">MIN2</text>
 <text x="1282.0" y="718.0" font-size="12" fill="#555" text-anchor="end">XH 2.54, no DIAG jumper</text>
@@ -225,5 +353,16 @@
 <rect x="362.0" y="750.5" width="14.0" height="14.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
 <text x="1016.0" y="786.0" font-size="14" fill="#9e9e9e" text-anchor="start">5V</text>
 <text x="1282.0" y="786.0" font-size="12" fill="#9e9e9e" text-anchor="end">leave empty</text>
+<rect x="1306.0" y="715.0" width="38.0" height="26.0" rx="0" fill="#00838f" stroke="#616161" stroke-width="1.5"/>
+<text x="1325.0" y="733.0" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold">PD2</text>
+<rect x="1344.0" y="715.0" width="38.0" height="26.0" rx="0" fill="#212121" stroke="#616161" stroke-width="1.5"/>
+<text x="1363.0" y="733.0" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold">GND</text>
+<rect x="1382.0" y="715.0" width="38.0" height="26.0" rx="0" fill="#fff" stroke="#616161" stroke-width="1.5"/>
+<text x="1401.0" y="733.0" font-size="12" fill="#757575" text-anchor="middle">5V</text>
+<polyline points="1302.0,710.0 1302.0,745.0 1424.0,745.0 1424.0,710.0" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="1301.0,710.0 1320.0,710.0" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="1330.0,710.0 1396.0,710.0" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="1406.0,710.0 1425.0,710.0" fill="none" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
+<text x="40.0" y="1000.0" font-size="14" fill="#b71c1c" text-anchor="start">Sockets with thick walls: gaps = notches (PH: opening), seen into the socket. This equals the plug seen from the wire side with its ribs up. Seen from the hole side, it is mirrored.</text>
 <text x="40.0" y="1024.0" font-size="14" fill="#555" text-anchor="start">Tick a box when the wire passed the continuity test from end to end and shows no short to its neighbours.</text>
 </svg>

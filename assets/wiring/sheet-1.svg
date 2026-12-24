@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1480" height="1040" viewBox="0 0 1480 1040" font-family="Helvetica, Arial, sans-serif">
 <rect x="0.0" y="0.0" width="1480.0" height="1040.0" rx="0" fill="#ffffff" stroke="none" stroke-width="1.5"/>
 <text x="40.0" y="52.0" font-size="28" fill="#212121" text-anchor="start" font-weight="bold">Overview: which cable goes where</text>
-<text x="40.0" y="80.0" font-size="15" fill="#555" text-anchor="start">Manta M5P seen from above, orientation as in the BIGTREETECH pinout. Grey connectors stay empty.</text>
+<text x="40.0" y="80.0" font-size="15" fill="#555" text-anchor="start">Manta M5P seen from above, orientation as in the BIGTREETECH pinout. Grey connectors stay empty. White marks: notch side of the socket.</text>
 <text x="1440.0" y="52.0" font-size="18" fill="#555" text-anchor="end">Sheet 1</text>
 <text x="1440.0" y="76.0" font-size="14" fill="#555" text-anchor="end">Kobra 2 Max / Manta M5P</text>
 <rect x="40.0" y="105.0" width="1024.9" height="709.6" rx="10" fill="#eceff1" stroke="#37474f" stroke-width="2"/>
@@ -25,8 +25,10 @@
 <rect x="369.2" y="205.4" width="37.2" height="79.0" rx="3" fill="#00838f" stroke="#263238" stroke-width="1.5"/>
 <text x="387.8" y="250.0" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">SPI</text>
 <rect x="416.7" y="203.6" width="156.2" height="67.0" rx="3" fill="#c62828" stroke="#263238" stroke-width="1.5"/>
+<rect x="489.8" y="201.6" width="10.0" height="7.0" rx="0" fill="#fff" stroke="#212121" stroke-width="1"/>
 <text x="494.8" y="242.1" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">EXP2</text>
 <rect x="574.8" y="203.6" width="153.5" height="67.0" rx="3" fill="#c62828" stroke="#263238" stroke-width="1.5"/>
+<rect x="646.5" y="201.6" width="10.0" height="7.0" rx="0" fill="#fff" stroke="#212121" stroke-width="1"/>
 <text x="651.5" y="242.1" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">EXP1</text>
 <rect x="421.3" y="281.7" width="118.1" height="46.5" rx="3" fill="#cfd8dc" stroke="#263238" stroke-width="1.5"/>
 <text x="480.4" y="310.0" font-size="13" fill="#607d8b" text-anchor="middle" font-weight="bold">Probe</text>
@@ -38,21 +40,31 @@
 <text x="445.9" y="375.1" font-size="11" fill="#607d8b" text-anchor="middle" font-weight="bold">IND</text>
 <text x="445.9" y="388.1" font-size="11" fill="#607d8b" text-anchor="middle" font-weight="bold">DET</text>
 <rect x="425.0" y="419.3" width="45.6" height="60.5" rx="3" fill="#c62828" stroke="#263238" stroke-width="1.5"/>
+<rect x="465.6" y="429.5" width="7.0" height="10.0" rx="0" fill="#fff" stroke="#212121" stroke-width="1"/>
+<rect x="465.6" y="459.7" width="7.0" height="10.0" rx="0" fill="#fff" stroke="#212121" stroke-width="1"/>
 <text x="447.8" y="454.6" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">FAN1</text>
 <rect x="425.0" y="481.7" width="45.6" height="60.5" rx="3" fill="#c62828" stroke="#263238" stroke-width="1.5"/>
+<rect x="465.6" y="491.8" width="7.0" height="10.0" rx="0" fill="#fff" stroke="#212121" stroke-width="1"/>
+<rect x="465.6" y="522.0" width="7.0" height="10.0" rx="0" fill="#fff" stroke="#212121" stroke-width="1"/>
 <text x="447.8" y="516.9" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">FAN0</text>
 <rect x="425.0" y="544.0" width="45.6" height="60.5" rx="3" fill="#cfd8dc" stroke="#263238" stroke-width="1.5"/>
 <text x="447.8" y="572.7" font-size="11" fill="#607d8b" text-anchor="middle" font-weight="bold">Pi</text>
 <text x="447.8" y="585.7" font-size="11" fill="#607d8b" text-anchor="middle" font-weight="bold">FAN</text>
 <rect x="425.0" y="606.3" width="45.6" height="58.6" rx="3" fill="#455a64" stroke="#263238" stroke-width="1.5"/>
+<rect x="465.6" y="615.9" width="7.0" height="10.0" rx="0" fill="#fff" stroke="#212121" stroke-width="1"/>
+<rect x="465.6" y="645.2" width="7.0" height="10.0" rx="0" fill="#fff" stroke="#212121" stroke-width="1"/>
 <text x="447.8" y="640.6" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">FAN</text>
 <rect x="425.0" y="687.2" width="61.4" height="48.4" rx="3" fill="#6d4c41" stroke="#263238" stroke-width="1.5"/>
+<rect x="435.4" y="685.2" width="10.0" height="7.0" rx="0" fill="#fff" stroke="#212121" stroke-width="1"/>
+<rect x="466.1" y="685.2" width="10.0" height="7.0" rx="0" fill="#fff" stroke="#212121" stroke-width="1"/>
 <text x="455.7" y="716.4" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">TB</text>
 <rect x="446.4" y="742.1" width="79.0" height="72.5" rx="3" fill="#212121" stroke="#263238" stroke-width="1.5"/>
 <text x="485.9" y="783.3" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">HB</text>
 <rect x="527.3" y="742.1" width="77.2" height="72.5" rx="3" fill="#212121" stroke="#263238" stroke-width="1.5"/>
 <text x="565.9" y="783.3" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">DCIN</text>
 <rect x="677.1" y="675.1" width="59.5" height="45.6" rx="3" fill="#c62828" stroke="#263238" stroke-width="1.5"/>
+<rect x="686.9" y="673.1" width="10.0" height="7.0" rx="0" fill="#fff" stroke="#212121" stroke-width="1"/>
+<rect x="716.7" y="673.1" width="10.0" height="7.0" rx="0" fill="#fff" stroke="#212121" stroke-width="1"/>
 <text x="706.8" y="702.9" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">TH0</text>
 <rect x="738.4" y="675.1" width="61.4" height="45.6" rx="3" fill="#cfd8dc" stroke="#263238" stroke-width="1.5"/>
 <text x="769.1" y="702.9" font-size="13" fill="#607d8b" text-anchor="middle" font-weight="bold">TH1</text>
@@ -63,22 +75,40 @@
 <rect x="839.8" y="742.1" width="79.0" height="72.5" rx="3" fill="#cfd8dc" stroke="#263238" stroke-width="1.5"/>
 <text x="879.3" y="783.3" font-size="13" fill="#607d8b" text-anchor="middle" font-weight="bold">HV IN</text>
 <rect x="742.2" y="132.9" width="51.2" height="76.3" rx="3" fill="#1565c0" stroke="#263238" stroke-width="1.5"/>
+<rect x="788.3" y="147.0" width="7.0" height="10.0" rx="0" fill="#fff" stroke="#212121" stroke-width="1"/>
+<rect x="788.3" y="185.1" width="7.0" height="10.0" rx="0" fill="#fff" stroke="#212121" stroke-width="1"/>
 <text x="767.7" y="176.0" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">MIN1</text>
 <rect x="742.2" y="261.2" width="51.2" height="76.3" rx="3" fill="#2e7d32" stroke="#263238" stroke-width="1.5"/>
+<rect x="788.3" y="275.3" width="7.0" height="10.0" rx="0" fill="#fff" stroke="#212121" stroke-width="1"/>
+<rect x="788.3" y="313.4" width="7.0" height="10.0" rx="0" fill="#fff" stroke="#212121" stroke-width="1"/>
 <text x="767.7" y="304.4" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">MIN2</text>
 <rect x="742.2" y="390.5" width="51.2" height="74.4" rx="3" fill="#6a1b9a" stroke="#263238" stroke-width="1.5"/>
+<rect x="788.3" y="404.1" width="7.0" height="10.0" rx="0" fill="#fff" stroke="#212121" stroke-width="1"/>
+<rect x="788.3" y="441.3" width="7.0" height="10.0" rx="0" fill="#fff" stroke="#212121" stroke-width="1"/>
 <text x="767.7" y="432.7" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">MIN3</text>
 <rect x="742.2" y="518.9" width="51.2" height="74.4" rx="3" fill="#ad1457" stroke="#263238" stroke-width="1.5"/>
+<rect x="788.3" y="532.5" width="7.0" height="10.0" rx="0" fill="#fff" stroke="#212121" stroke-width="1"/>
+<rect x="788.3" y="569.6" width="7.0" height="10.0" rx="0" fill="#fff" stroke="#212121" stroke-width="1"/>
 <text x="767.7" y="561.1" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">MIN4</text>
 <rect x="1021.2" y="153.4" width="43.7" height="102.3" rx="3" fill="#1565c0" stroke="#263238" stroke-width="1.5"/>
+<rect x="1019.2" y="173.9" width="7.0" height="10.0" rx="0" fill="#fff" stroke="#212121" stroke-width="1"/>
+<rect x="1019.2" y="225.1" width="7.0" height="10.0" rx="0" fill="#fff" stroke="#212121" stroke-width="1"/>
 <text x="1043.0" y="209.5" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">M1</text>
 <rect x="1021.2" y="258.5" width="43.7" height="100.4" rx="3" fill="#2e7d32" stroke="#263238" stroke-width="1.5"/>
+<rect x="1019.2" y="278.6" width="7.0" height="10.0" rx="0" fill="#fff" stroke="#212121" stroke-width="1"/>
+<rect x="1019.2" y="328.8" width="7.0" height="10.0" rx="0" fill="#fff" stroke="#212121" stroke-width="1"/>
 <text x="1043.0" y="313.7" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">M2</text>
 <rect x="1021.2" y="360.8" width="43.7" height="97.7" rx="3" fill="#6a1b9a" stroke="#263238" stroke-width="1.5"/>
+<rect x="1019.2" y="380.2" width="7.0" height="10.0" rx="0" fill="#fff" stroke="#212121" stroke-width="1"/>
+<rect x="1019.2" y="429.0" width="7.0" height="10.0" rx="0" fill="#fff" stroke="#212121" stroke-width="1"/>
 <text x="1043.0" y="414.6" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">M3A</text>
 <rect x="1021.2" y="460.3" width="43.7" height="97.7" rx="3" fill="#6a1b9a" stroke="#263238" stroke-width="1.5"/>
+<rect x="1019.2" y="479.7" width="7.0" height="10.0" rx="0" fill="#fff" stroke="#212121" stroke-width="1"/>
+<rect x="1019.2" y="528.5" width="7.0" height="10.0" rx="0" fill="#fff" stroke="#212121" stroke-width="1"/>
 <text x="1043.0" y="514.1" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">M3B</text>
 <rect x="1021.2" y="560.7" width="43.7" height="93.0" rx="3" fill="#ef6c00" stroke="#263238" stroke-width="1.5"/>
+<rect x="1019.2" y="579.0" width="7.0" height="10.0" rx="0" fill="#fff" stroke="#212121" stroke-width="1"/>
+<rect x="1019.2" y="625.5" width="7.0" height="10.0" rx="0" fill="#fff" stroke="#212121" stroke-width="1"/>
 <text x="1043.0" y="612.2" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">M4</text>
 <rect x="1021.2" y="656.5" width="43.7" height="101.4" rx="3" fill="#cfd8dc" stroke="#263238" stroke-width="1.5"/>
 <text x="1043.0" y="712.2" font-size="13" fill="#607d8b" text-anchor="middle" font-weight="bold">M5</text>
